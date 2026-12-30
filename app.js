@@ -5,6 +5,9 @@
 /* ================= i18n ================= */
 const I18N = {
   zh: {
+    'language': '語言', 'theme': '佈景主題', 'theme.auto': '自動', 'theme.light': '淺色', 'theme.dark': '深色',
+    'svc.from': '{price} 起', 'l.noMatch': '沒有符合篩選條件的紀錄。',
+    'alert.storage': '瀏覽器無法儲存變更。離開前請先匯出備份。',
     'doc.title': 'Dar Desk — AI 諮詢服務工作台',
     'brand.tag': 'AI 諮詢服務工作台',
     'nav.home': '服務', 'nav.quote': '報價器', 'nav.log': '工作紀錄', 'nav.settings': '設定',
@@ -104,7 +107,7 @@ const I18N = {
     'demo.wNoNext': '沒有下一步：',
     'demo.wBadTarget': '指向不存在的節點：',
     'demo.noStart': '沒有「開始」節點',
-    'demo.renderFail': '（無法連上 Mermaid CDN，僅顯示原始碼）',
+    'demo.renderFail': '無法顯示流程圖，請參考下方原始碼。',
     'demo.importBad': '這個檔案不是有效的流程 JSON。',
     'demo.crossTitle': '想看實際交付長什麼樣？',
     'demo.crossText': '內建三個可互動的範例：報價試算器、流程圖 PoC（Mermaid → JSON／XML／CSV／MD）、蕃茄鐘 PoC。',
@@ -123,6 +126,9 @@ const I18N = {
     'pomo.done': '時間到！',
   },
   en: {
+    'language': 'Language', 'theme': 'Theme', 'theme.auto': 'System', 'theme.light': 'Light', 'theme.dark': 'Dark',
+    'svc.from': 'from {price}', 'l.noMatch': 'No records match these filters.',
+    'alert.storage': 'Your browser could not save changes. Export a backup before leaving.',
     'doc.title': 'Dar Desk — AI Consulting Workbench',
     'brand.tag': 'AI Consulting Workbench',
     'nav.home': 'Services', 'nav.quote': 'Quote', 'nav.log': 'Sessions', 'nav.settings': 'Settings',
@@ -222,7 +228,7 @@ const I18N = {
     'demo.wNoNext': 'No next step: ',
     'demo.wBadTarget': 'Points to a missing node: ',
     'demo.noStart': 'No start node',
-    'demo.renderFail': '(Mermaid CDN unreachable — source shown only)',
+    'demo.renderFail': 'Diagram unavailable. The source is shown below.',
     'demo.importBad': 'This file is not a valid flow JSON.',
     'demo.crossTitle': 'Want to see what a deliverable looks like?',
     'demo.crossText': 'Three interactive examples built in: a quote estimator, a flowchart PoC (Mermaid → JSON / XML / CSV / MD), and a pomodoro PoC.',
@@ -241,6 +247,9 @@ const I18N = {
     'pomo.done': "Time's up!",
   },
   'zh-Hans': {
+    'language': '语言', 'theme': '主题', 'theme.auto': '自动', 'theme.light': '浅色', 'theme.dark': '深色',
+    'svc.from': '{price} 起', 'l.noMatch': '没有符合筛选条件的记录。',
+    'alert.storage': '浏览器无法保存更改。离开前请先导出备份。',
     'doc.title': 'Dar Desk — AI 咨询服务工作台',
     'brand.tag': 'AI 咨询服务工作台',
     'nav.home': '服务', 'nav.quote': '报价器', 'nav.log': '工作记录', 'nav.settings': '设置',
@@ -340,7 +349,7 @@ const I18N = {
     'demo.wNoNext': '没有下一步：',
     'demo.wBadTarget': '指向不存在的节点：',
     'demo.noStart': '没有「开始」节点',
-    'demo.renderFail': '（无法连上 Mermaid CDN，仅显示源码）',
+    'demo.renderFail': '无法显示流程图，请查看下方源码。',
     'demo.importBad': '这个文件不是有效的流程 JSON。',
     'demo.crossTitle': '想看实际交付长什么样？',
     'demo.crossText': '内建三个可互动的范例：报价试算器、流程图 PoC（Mermaid → JSON／XML／CSV／MD）、蕃茄钟 PoC。',
@@ -359,6 +368,9 @@ const I18N = {
     'pomo.done': '时间到！',
   },
   ja: {
+    'language': '言語', 'theme': 'テーマ', 'theme.auto': '自動', 'theme.light': 'ライト', 'theme.dark': 'ダーク',
+    'svc.from': '{price} から', 'l.noMatch': '条件に一致する記録がありません。',
+    'alert.storage': 'ブラウザに変更を保存できません。ページを閉じる前にバックアップをエクスポートしてください。',
     'doc.title': 'Dar Desk — AIコンサルティングワークベンチ',
     'brand.tag': 'AIコンサルティングワークベンチ',
     'nav.home': 'サービス', 'nav.quote': '見積もり', 'nav.log': '作業記録', 'nav.settings': '設定',
@@ -458,7 +470,7 @@ const I18N = {
     'demo.wNoNext': '次のステップがありません：',
     'demo.wBadTarget': '存在しないノードを指しています：',
     'demo.noStart': '「開始」ノードがありません',
-    'demo.renderFail': '（Mermaid CDN に接続できないためソースのみ表示）',
+    'demo.renderFail': '図を表示できません。下のソースをご覧ください。',
     'demo.importBad': 'このファイルは有効なフローJSONではありません。',
     'demo.crossTitle': '実際の納品物を見てみたい方へ',
     'demo.crossText': 'インタラクティブな実例を3つ内蔵：見積もりツール、フローチャート PoC（Mermaid → JSON／XML／CSV／MD）、ポモドーロ PoC。',
@@ -500,7 +512,7 @@ const K = { records: 'dardesk.v1.records', config: 'dardesk.v1.config', lang: 'd
 // migrate data saved under the pre-rename muse-desk keys (old keys stay as backup)
 (function migrateLegacyKeys() {
   try {
-    for (const k of Object.keys(K)) {
+    for (const k of Object.values(K)) {
       const legacy = k.replace('dardesk.v1.', 'musedesk.v1.');
       if (localStorage.getItem(k) == null && localStorage.getItem(legacy) != null) {
         localStorage.setItem(k, localStorage.getItem(legacy));
@@ -517,18 +529,80 @@ function loadJSON(key, fallback) {
     return v == null ? fallback : v;
   } catch (e) { return fallback; }
 }
+const unsavedKeys = new Set();
 function saveJSON(key, value) {
-  try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* private mode */ }
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+    if (unsavedKeys.delete(key) && !unsavedKeys.size) $('storage-warning').hidden = true;
+    return true;
+  } catch {
+    unsavedKeys.add(key);
+    $('storage-warning').hidden = false;
+    return false;
+  }
 }
 
-let config = Object.assign({}, DEFAULT_CONFIG, loadJSON(K.config, {}));
-if (!Array.isArray(config.addons) || config.addons.length === 0) config.addons = DEFAULT_CONFIG.addons.slice();
-let records = loadJSON(K.records, []);
-if (!Array.isArray(records)) records = [];
+function nonnegative(value, fallback = 0) {
+  const n = typeof value === 'string' && value.trim() ? Number(value) : value;
+  return Number.isFinite(n) && n >= 0 ? n : fallback;
+}
+
+function contactURL(value) {
+  if (typeof value !== 'string' || !/^https?:\/\//i.test(value.trim())) return '';
+  try { return new URL(value).hostname ? value.trim() : ''; } catch { return ''; }
+}
+
+function normalizeConfig(value) {
+  const c = { ...DEFAULT_CONFIG, ...value };
+  for (const key of ['demoBase', 'hourlyRate', 'freeRate']) {
+    c[key] = nonnegative(c[key], DEFAULT_CONFIG[key]);
+  }
+  c.currency = typeof c.currency === 'string' && c.currency.trim() ? c.currency.trim() : DEFAULT_CONFIG.currency;
+  c.github = contactURL(c.github);
+  c.linkedin = contactURL(c.linkedin);
+  const addons = Array.isArray(c.addons) ? c.addons : DEFAULT_CONFIG.addons;
+  c.addons = addons.filter((a) => a && typeof a === 'object' && !Array.isArray(a)).map((a) => ({
+    zh: typeof a.zh === 'string' ? a.zh : '',
+    en: typeof a.en === 'string' ? a.en : '',
+    price: nonnegative(a.price),
+  }));
+  return c;
+}
+
+function newRecordId() {
+  return Date.now() + '-' + Math.random().toString(36).slice(2, 7);
+}
+
+function normalizeRecords(rows) {
+  if (!Array.isArray(rows)) return [];
+  const ids = new Set();
+  const result = [];
+  for (const r of rows) {
+    if (typeof r?.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(r.date)) continue;
+    const date = new Date(r.date);
+    if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== r.date) continue;
+    let id = typeof r.id === 'string' || typeof r.id === 'number' ? String(r.id) : '';
+    if (!id || ids.has(id)) id = newRecordId();
+    ids.add(id);
+    result.push({
+      ...r, id,
+      service: ['demo', 'consult', 'free', 'other'].includes(r.service) ? r.service : 'other',
+      status: ['quoted', 'active', 'paid'].includes(r.status) ? r.status : 'quoted',
+      client: typeof r.client === 'string' ? r.client : '',
+      note: typeof r.note === 'string' ? r.note : '',
+      amount: nonnegative(r.amount), hours: nonnegative(r.hours),
+    });
+  }
+  return result;
+}
+
+let config = normalizeConfig(loadJSON(K.config, {}));
+let records = normalizeRecords(loadJSON(K.records, []));
 const LANGS = ['zh', 'zh-Hans', 'en', 'ja'];
-let langRaw = loadJSON(K.lang, 'zh');
+const langRaw = loadJSON(K.lang, 'zh');
 let lang = LANGS.includes(langRaw) ? langRaw : 'zh';
-let theme = ['auto', 'light', 'dark'].includes(loadJSON(K.theme, 'auto')) ? loadJSON(K.theme, 'auto') : 'auto';
+const themeRaw = loadJSON(K.theme, 'auto');
+let theme = ['auto', 'light', 'dark'].includes(themeRaw) ? themeRaw : 'auto';
 
 function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || I18N.zh[key] || key; }
 // proposal-language lookup (falls back to the UI language)
@@ -563,51 +637,99 @@ function applyI18n() {
   document.title = t('doc.title');
   document.querySelectorAll('[data-i18n]').forEach((n) => { n.textContent = t(n.getAttribute('data-i18n')); });
   $('lang-select').value = lang;
+  $('lang-select').setAttribute('aria-label', t('language'));
+  applyTheme();
   $('q-hours-unit').textContent = t('q.unit');
 }
 
+const darkScheme = window.matchMedia?.('(prefers-color-scheme: dark)');
 const THEME_ICON = { auto: '◐', light: '☀', dark: '●' };
 function applyTheme() {
   document.documentElement.setAttribute('data-theme', theme);
-  $('btn-theme').textContent = THEME_ICON[theme];
+  const button = $('btn-theme');
+  button.textContent = THEME_ICON[theme];
+  button.title = t('theme') + ' · ' + t('theme.' + theme);
+  button.setAttribute('aria-label', button.title);
 }
 
 /* ================= tabs ================= */
+function selectButton(group, active) {
+  const state = group.getAttribute('role') === 'tablist' ? 'aria-selected' : 'aria-checked';
+  for (const button of group.querySelectorAll('button')) {
+    const selected = button === active;
+    button.classList.toggle('is-active', selected);
+    button.setAttribute(state, String(selected));
+    button.tabIndex = selected ? 0 : -1;
+  }
+}
+
+function setupButtonGroup(group) {
+  const buttons = [...group.querySelectorAll('button')];
+  selectButton(group, group.querySelector('.is-active'));
+  group.addEventListener('keydown', (event) => {
+    const i = buttons.indexOf(event.target);
+    if (i < 0 || event.altKey || event.ctrlKey || event.metaKey) return;
+    let next;
+    switch (event.key) {
+      case 'Home': next = 0; break;
+      case 'End': next = buttons.length - 1; break;
+      case 'ArrowLeft': case 'ArrowUp': next = (i + buttons.length - 1) % buttons.length; break;
+      case 'ArrowRight': case 'ArrowDown': next = (i + 1) % buttons.length; break;
+      default: return;
+    }
+    event.preventDefault();
+    buttons[next].focus();
+    buttons[next].click();
+  });
+}
+
 function switchTab(name) {
-  document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('is-active', b.dataset.tab === name));
+  const tab = $('tab-' + name);
+  if (!tab) return;
+  selectButton(tab.parentElement, tab);
   document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('is-active', p.id === 'panel-' + name));
-  if (name === 'log') renderChart();
-  if (name === 'demo') { renderFlowEditor(); renderFlowOutput(); }
+  if (name === 'log') { renderTiles(); renderChart(); }
+  if (name === 'demo') renderFlowEditor();
+  else cancelFlowPreview();
+  window.scrollTo(0, 0);
 }
 
 /* ================= home ================= */
 function renderHome() {
   const base = fmtMoney(config.demoBase);
-  $('home-demo-price').textContent = lang === 'zh' ? base + ' 起' : 'from ' + base;
+  $('home-demo-price').textContent = t('svc.from').replace('{price}', () => base);
   $('home-rate').textContent = fmtMoney(config.hourlyRate) + ' / ' + t('q.unit');
   $('home-free-rate').textContent = fmtMoney(config.freeRate) + ' / ' + t('q.unit');
-  const gh = $('hero-link-github');
-  if (config.github) gh.href = config.github;
-  const li = $('hero-link-linkedin');
-  if (config.linkedin) { li.href = config.linkedin; li.classList.remove('is-hidden'); }
-  else li.classList.add('is-hidden');
+  for (const key of ['github', 'linkedin']) {
+    const link = $('hero-link-' + key);
+    link.classList.toggle('is-hidden', !config[key]);
+    if (config[key]) link.href = config[key];
+    else link.removeAttribute('href');
+  }
 }
 
 /* ================= quote ================= */
 let quoteService = 'demo';
 let quoteOutlang = 'en';
+let proposalLanguageChosen = false;
 const selectedAddons = new Set();
 const selectedTopics = new Set(['ai']);
 
+function addonName(addon, locale) {
+  return locale.startsWith('zh') ? addon.zh || addon.en : addon.en || addon.zh;
+}
+
+function invalidateProposal() {
+  $('q-output-wrap').classList.add('is-hidden');
+  $('q-generate').setAttribute('aria-expanded', 'false');
+}
+
 function renderQuote() {
-  document.querySelectorAll('[data-qsvc]').forEach((b) => {
-    b.classList.toggle('is-active', b.dataset.qsvc === quoteService);
-  });
+  selectButton($('q-service'), document.querySelector('[data-qsvc="' + quoteService + '"]'));
   const isDemo = quoteService === 'demo';
   $('q-demo-block').classList.toggle('is-hidden', !isDemo);
   $('q-consult-block').classList.toggle('is-hidden', isDemo);
   $('q-topics-wrap').classList.toggle('is-hidden', quoteService === 'free');
-  if (isDemo) { quoteOutlang = $('q-outlang').value === 'zh' ? 'zh' : 'en'; }
   $('q-outlang').value = quoteOutlang;
 
   const box = $('q-addons');
@@ -622,17 +744,18 @@ function renderQuote() {
   base.appendChild(el('span', 'addon-price', fmtMoney(config.demoBase)));
   box.appendChild(base);
 
-  config.addons.forEach((a, i) => {
+  config.addons.forEach((a) => {
     const row = el('label', 'addon-item');
     const cb = document.createElement('input');
     cb.type = 'checkbox';
-    cb.checked = selectedAddons.has(i);
+    cb.checked = selectedAddons.has(a);
     cb.addEventListener('change', () => {
-      if (cb.checked) selectedAddons.add(i); else selectedAddons.delete(i);
+      if (cb.checked) selectedAddons.add(a); else selectedAddons.delete(a);
+      invalidateProposal();
       renderQuoteSummary();
     });
     row.appendChild(cb);
-    row.appendChild(el('span', 'addon-name', lang === 'zh' ? a.zh || a.en : a.en || a.zh));
+    row.appendChild(el('span', 'addon-name', addonName(a, lang)));
     row.appendChild(el('span', 'addon-price', fmtMoney(a.price)));
     box.appendChild(row);
   });
@@ -646,6 +769,7 @@ function renderQuote() {
     cb.checked = selectedTopics.has(key);
     cb.addEventListener('change', () => {
       if (cb.checked) selectedTopics.add(key); else selectedTopics.delete(key);
+      invalidateProposal();
     });
     lab.appendChild(cb);
     lab.appendChild(el('span', null, t('topic.' + key)));
@@ -655,22 +779,29 @@ function renderQuote() {
   renderQuoteSummary();
 }
 
-function quoteTotals() {
+function hourlyAmount(service, hours) {
+  if (!(hours > 0) || (service !== 'consult' && service !== 'free')) return null;
+  return Math.round(hours * (service === 'free' ? config.freeRate : config.hourlyRate));
+}
+
+function quoteTotals(locale = lang) {
   if (quoteService === 'demo') {
     let total = Number(config.demoBase) || 0;
-    const lines = [[t('q.base.name'), config.demoBase]];
-    config.addons.forEach((a, i) => {
-      if (selectedAddons.has(i)) {
+    const lines = [[I18N[locale]['q.base.name'], config.demoBase]];
+    config.addons.forEach((a) => {
+      if (selectedAddons.has(a)) {
         total += Number(a.price) || 0;
-        lines.push([lang === 'zh' ? a.zh || a.en : a.en || a.zh, a.price]);
+        lines.push([addonName(a, locale), a.price]);
       }
     });
     return { lines, total };
   }
-  const hours = Math.max(0, Number($('q-hours').value) || 0);
-  const rate = quoteService === 'free' ? config.freeRate : config.hourlyRate;
-  const total = Math.round(hours * (Number(rate) || 0));
+  const input = $('q-hours');
+  if (!input.validity.valid) return { lines: [], total: null };
+  const hours = input.valueAsNumber;
+  const total = hourlyAmount(quoteService, hours);
   return {
+    hours,
     lines: [
       [serviceName(quoteService) + ' × ' + hours + ' ' + t('q.unit'), total],
     ],
@@ -688,7 +819,7 @@ function renderQuoteSummary() {
     row.appendChild(el('span', 'sl-val', fmtMoney(val)));
     box.appendChild(row);
   });
-  $('q-total').textContent = fmtMoney(total);
+  $('q-total').textContent = total == null ? '—' : fmtMoney(total);
 }
 
 function contactLine(l) {
@@ -708,10 +839,12 @@ function topicsText() {
 function generateProposal() {
   quoteOutlang = $('q-outlang').value;
   const l = quoteOutlang;
-  const total = quoteTotals().total;
-  let text = '';
+  if (quoteService !== 'demo' && !$('q-hours').reportValidity()) return;
+  const { lines, total, hours } = quoteTotals(l);
+  const separator = l === 'en' ? ' — ' : '：';
+  const items = lines.map(([n, v]) => '- ' + n + separator + fmtMoney(v)).join('\n');
+  let text;
   if (quoteService === 'demo' && l === 'en') {
-    const items = quoteTotals().lines.map(([n, v]) => '- ' + n + ' — ' + fmtMoney(v)).join('\n');
     text = [
       'Hi! Here is a proposed scope and quote for the demo.',
       '',
@@ -731,7 +864,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'demo' && l === 'zh') {
-    const items = quoteTotals().lines.map(([n, v]) => '- ' + n + '：' + fmtMoney(v)).join('\n');
     text = [
       '你好！以下是這次 Demo 的建議範圍與報價：',
       '',
@@ -751,7 +883,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'consult' && l === 'en') {
-    const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
       'Hi! Here is the plan and rate for our conversation.',
       '',
@@ -771,7 +902,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'free' && l === 'en') {
-    const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
       'Hi! Here is the plan for our free-talk session.',
       '',
@@ -790,7 +920,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'free' && l === 'zh') {
-    const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
       '你好！以下是我們自由聊的安排與報價：',
       '',
@@ -810,7 +939,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'demo' && l === 'zh-Hans') {
-    const items = quoteTotals().lines.map(([n, v]) => '- ' + n + '：' + fmtMoney(v)).join('\n');
     text = [
       '你好！以下是这次 Demo 的建议范围与报价：',
       '',
@@ -830,7 +958,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'demo' && l === 'ja') {
-    const items = quoteTotals().lines.map(([n, v]) => '- ' + n + '：' + fmtMoney(v)).join('\n');
     text = [
       'こんにちは！デモの範囲と見積もりをご提案します。',
       '',
@@ -850,7 +977,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'consult' && l === 'zh-Hans') {
-    const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
       '你好！以下是我们对谈的安排与报价：',
       '',
@@ -870,7 +996,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'consult' && l === 'ja') {
-    const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
       'こんにちは！対談の進め方と料金のご案内です。',
       '',
@@ -890,7 +1015,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'free' && l === 'zh-Hans') {
-    const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
       '你好！以下是我们自由聊的安排与报价：',
       '',
@@ -910,7 +1034,6 @@ function generateProposal() {
       '',
     ];
   } else if (quoteService === 'free' && l === 'ja') {
-    const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
       'こんにちは！フリートークの進め方と料金のご案内です。',
       '',
@@ -930,7 +1053,6 @@ function generateProposal() {
       '',
     ];
   } else {
-    const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
       '你好！以下是我們對談的安排與報價：',
       '',
@@ -955,11 +1077,14 @@ function generateProposal() {
   text.push('— Dar');
   const out = $('q-output');
   out.value = text.join('\n');
+  out.lang = HTML_LANG[l];
   $('q-output-wrap').classList.remove('is-hidden');
+  $('q-generate').setAttribute('aria-expanded', 'true');
+  out.focus();
+  out.setSelectionRange(0, 0);
 }
 
-async function copyProposal() {
-  const out = $('q-output');
+async function copyOutput(out, btn) {
   let ok = false;
   try {
     await navigator.clipboard.writeText(out.value);
@@ -969,17 +1094,16 @@ async function copyProposal() {
     try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
   }
   if (ok) {
-    const btn = $('q-copy');
-    const old = btn.textContent;
+    clearTimeout(btn.copyTimer);
     btn.textContent = t('q.copied');
-    setTimeout(() => { btn.textContent = t('q.copy'); }, 1500);
+    btn.copyTimer = setTimeout(() => { btn.textContent = t('q.copy'); }, 1500);
   }
 }
-function downloadProposal() {
-  const blob = new Blob([$('q-output').value], { type: 'text/markdown;charset=utf-8' });
+function downloadFile(text, name, type) {
+  const blob = new Blob([text], { type: type + ';charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'proposal-' + todayISO().replaceAll('-', '') + '.md';
+  a.download = name;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 3000);
 }
@@ -1021,8 +1145,9 @@ function renderRecords() {
     .filter((r) => (month === 'all' || (r.date || '').slice(0, 7) === month))
     .filter((r) => (status === 'all' || r.status === status))
     .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.id || '').localeCompare(a.id || ''));
+  $('rec-empty').textContent = t(records.length ? 'l.noMatch' : 'l.empty');
   $('rec-empty').classList.toggle('is-hidden', list.length > 0);
-  list.forEach((r) => {
+  list.forEach((r, index) => {
     const tr = document.createElement('tr');
     const tdDate = el('td', null, r.date || '—');
     const tdClient = el('td', null, r.client || '—');
@@ -1036,7 +1161,10 @@ function renderRecords() {
     const btnEdit = el('button', 'mini-btn', t('act.edit'));
     btnEdit.addEventListener('click', () => startEdit(r.id));
     const btnDel = el('button', 'mini-btn is-danger', t('act.delete'));
-    btnDel.addEventListener('click', () => deleteRecord(r.id));
+    const context = ' ' + r.date + ' ' + r.client;
+    btnEdit.setAttribute('aria-label', t('act.edit') + context);
+    btnDel.setAttribute('aria-label', t('act.delete') + context);
+    btnDel.addEventListener('click', () => deleteRecord(r.id, index));
     tdAct.appendChild(btnEdit);
     tdAct.appendChild(document.createTextNode(' '));
     tdAct.appendChild(btnDel);
@@ -1078,7 +1206,10 @@ function renderChart() {
   const H = 190;
   svg.setAttribute('width', W);
   svg.setAttribute('height', H);
-  const NS = 'http://www.w3.org/2000/svg';
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const tip = $('chart-tip');
+  tip.hidden = true;
+  const focusedMonth = document.activeElement?.dataset?.month;
   svg.textContent = '';
 
   const now = new Date();
@@ -1086,7 +1217,7 @@ function renderChart() {
   for (let i = 5; i >= 0; i--) {
     const d = new Date(now.getFullYear(), now.getMonth() - i, 1);
     const key = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
-    months.push({ key, label: d.toLocaleDateString(lang === 'zh' ? 'zh-TW' : 'en-US', { month: 'short' }), sum: 0, count: 0 });
+    months.push({ key, label: d.toLocaleDateString(HTML_LANG[lang], { month: 'short' }), sum: 0, count: 0 });
   }
   records.forEach((r) => {
     if (r.status !== 'paid') return;
@@ -1094,9 +1225,6 @@ function renderChart() {
     if (m) { m.sum += Number(r.amount) || 0; m.count += 1; }
   });
 
-  const locale = lang === 'zh' ? 'zh-TW' : 'en-US';
-  const tip = $('chart-tip');
-  const svgNS = NS;
   const padTop = 26, padBottom = 26, padX = 6;
   const innerW = W - padX * 2;
   const innerH = H - padTop - padBottom;
@@ -1115,9 +1243,10 @@ function renderChart() {
     const cx = padX + slot * i + slot / 2;
     const h = (m.sum / maxVal) * innerH;
     const y = baseY - h;
+    let path;
     if (m.sum > 0) {
       const r = Math.min(4, h / 2);
-      const path = document.createElementNS(svgNS, 'path');
+      path = document.createElementNS(svgNS, 'path');
       path.setAttribute('d',
         'M' + (cx - barW / 2) + ',' + baseY +
         ' L' + (cx - barW / 2) + ',' + (y + r) +
@@ -1126,9 +1255,6 @@ function renderChart() {
         ' Q' + (cx + barW / 2) + ',' + y + ' ' + (cx + barW / 2) + ',' + (y + r) +
         ' L' + (cx + barW / 2) + ',' + baseY + ' Z');
       path.setAttribute('class', 'bar');
-      path.setAttribute('tabindex', '0');
-      path.setAttribute('role', 'img');
-      path.setAttribute('aria-label', m.key + ' ' + fmtMoney(m.sum));
       svg.appendChild(path);
 
       const cap = document.createElementNS(svgNS, 'text');
@@ -1137,7 +1263,9 @@ function renderChart() {
       cap.setAttribute('text-anchor', 'middle');
       cap.setAttribute('class', 'cap-label');
       cap.textContent = fmtCompact(m.sum);
+      cap.setAttribute('aria-hidden', 'true');
       svg.appendChild(cap);
+      if (cap.getComputedTextLength?.() > slot - 2) cap.remove();
     }
     const ml = document.createElementNS(svgNS, 'text');
     ml.setAttribute('x', cx);
@@ -1145,6 +1273,7 @@ function renderChart() {
     ml.setAttribute('text-anchor', 'middle');
     ml.setAttribute('class', 'month-label');
     ml.textContent = m.label;
+    ml.setAttribute('aria-hidden', 'true');
     svg.appendChild(ml);
 
     // transparent hit target, wider than the mark
@@ -1154,50 +1283,54 @@ function renderChart() {
     hit.setAttribute('width', slot);
     hit.setAttribute('height', innerH + padBottom + 12);
     hit.setAttribute('fill', 'transparent');
+    hit.dataset.month = m.key;
+    hit.setAttribute('tabindex', '0');
+    hit.setAttribute('role', 'img');
+    hit.setAttribute('aria-label', [m.key, fmtMoney(m.sum), m.count + ' ' + t('tip.sessions')].join(', '));
     const showTip = (evt) => {
-      svg.querySelectorAll('.bar').forEach((b) => b.classList.remove('is-hover'));
-      if (m.sum > 0) {
-        const barEl = svg.querySelectorAll('.bar')[i] || svg.querySelectorAll('.bar')[Math.max(0, i - 1)];
-        if (barEl) barEl.classList.add('is-hover');
-      }
-      tip.textContent = '';
-      tip.appendChild(el('div', 'tip-month', m.key));
-      tip.appendChild(el('div', 'tip-val', fmtMoney(m.sum)));
-      tip.appendChild(el('div', 'tip-sub', m.count + ' ' + t('tip.sessions')));
+      path?.classList.add('is-hover');
+      tip.replaceChildren(el('div', 'tip-month', m.key), el('div', 'tip-val', fmtMoney(m.sum)),
+        el('div', 'tip-sub', m.count + ' ' + t('tip.sessions')));
       tip.hidden = false;
-      const boxRect = box.getBoundingClientRect();
-      let x = evt.clientX - boxRect.left + 14;
-      let y = evt.clientY - boxRect.top - 10;
-      x = Math.min(Math.max(4, x), box.clientWidth - tip.offsetWidth - 6);
-      y = Math.min(Math.max(4, y), box.clientHeight - tip.offsetHeight - 4);
-      tip.style.left = x + 'px';
-      tip.style.top = y + 'px';
+      const bounds = box.getBoundingClientRect();
+      const x = evt.type === 'focus' ? cx : evt.clientX - bounds.left;
+      const y = evt.type === 'focus' ? 60 : evt.clientY - bounds.top;
+      tip.style.left = Math.max(4, Math.min(x + 14, W - tip.offsetWidth - 6)) + 'px';
+      tip.style.top = Math.max(4, Math.min(y - 10, H - tip.offsetHeight - 4)) + 'px';
     };
     const hideTip = () => {
       tip.hidden = true;
-      svg.querySelectorAll('.bar').forEach((b) => b.classList.remove('is-hover'));
+      path?.classList.remove('is-hover');
     };
-    hit.addEventListener('pointermove', showTip);
+    hit.addEventListener('pointerenter', showTip);
     hit.addEventListener('pointerleave', hideTip);
-    hit.addEventListener('focus', (e) => showTip({ clientX: box.getBoundingClientRect().left + cx, clientY: box.getBoundingClientRect().top + 60 }));
+    hit.addEventListener('focus', showTip);
     hit.addEventListener('blur', hideTip);
+    hit.addEventListener('keydown', (e) => { if (e.key === 'Escape') hideTip(); });
     svg.appendChild(hit);
+    if (focusedMonth === m.key) hit.focus({ preventScroll: true });
   });
-
-  svg.setAttribute('aria-label',
-    months.map((m) => m.key + ': ' + fmtMoney(m.sum)).join(', ') || t('chart.empty'));
 }
 
 /* ================= log: form ================= */
+function renderFormActions() {
+  const title = $('form-title');
+  const submit = $('f-submit');
+  title.dataset.i18n = editingId ? 'form.editTitle' : 'form.addTitle';
+  submit.dataset.i18n = editingId ? 'f.save' : 'f.add';
+  title.textContent = t(title.dataset.i18n);
+  submit.textContent = t(submit.dataset.i18n);
+  $('f-cancel').classList.toggle('is-hidden', !editingId);
+}
+
 function resetForm() {
   editingId = null;
   $('rec-form').reset();
   $('f-date').value = todayISO();
   $('f-status').value = 'quoted';
   $('f-amount').value = '';
-  $('form-title').textContent = t('form.addTitle');
-  $('f-submit').textContent = t('f.add');
-  $('f-cancel').classList.add('is-hidden');
+  delete $('f-amount').dataset.auto;
+  renderFormActions();
 }
 function startEdit(id) {
   const r = records.find((x) => x.id === id);
@@ -1210,32 +1343,41 @@ function startEdit(id) {
   $('f-amount').value = r.amount != null ? r.amount : '';
   $('f-status').value = r.status || 'quoted';
   $('f-note').value = r.note || '';
-  $('form-title').textContent = t('form.editTitle');
-  $('f-submit').textContent = t('f.save');
-  $('f-cancel').classList.remove('is-hidden');
+  // Stored records have no auto-price flag. Keep custom amounts when hours change.
+  if (hourlyAmount(r.service, r.hours) === r.amount) $('f-amount').dataset.auto = 'true';
+  else delete $('f-amount').dataset.auto;
+  renderFormActions();
+  $('f-date').focus({ preventScroll: true });
   $('form-title').scrollIntoView({ block: 'center' });
 }
-function deleteRecord(id) {
+function deleteRecord(id, index) {
   if (!confirm(t('confirm.deleteRec'))) return;
   records = records.filter((r) => r.id !== id);
   saveJSON(K.records, records);
   if (editingId === id) resetForm();
   renderLog();
+  const rows = $('rec-tbody').rows;
+  const next = rows[index] || rows[index - 1];
+  (next?.querySelector('.mini-btn') || $('fl-month')).focus();
 }
 function autoAmount() {
-  const svc = $('f-service').value;
-  const hours = Number($('f-hours').value) || 0;
-  if ((svc === 'consult' || svc === 'free') && hours > 0) {
-    const rate = svc === 'free' ? config.freeRate : config.hourlyRate;
-    $('f-amount').value = Math.round(hours * (Number(rate) || 0));
+  const amount = $('f-amount');
+  if (amount.value && !amount.dataset.auto) return;
+  const suggested = hourlyAmount($('f-service').value, $('f-hours').valueAsNumber);
+  if (suggested !== null) {
+    amount.value = suggested;
+    amount.dataset.auto = 'true';
+  } else if (amount.dataset.auto) {
+    amount.value = '';
+    delete amount.dataset.auto;
   }
 }
 function submitRecord(evt) {
   evt.preventDefault();
-  const amount = Number($('f-amount').value);
-  if (!(amount >= 0)) return;
+  const amount = $('f-amount').valueAsNumber;
+  if (!Number.isFinite(amount) || amount < 0) return;
   const rec = {
-    id: editingId || (Date.now() + '-' + Math.random().toString(36).slice(2, 7)),
+    id: editingId || newRecordId(),
     date: $('f-date').value || todayISO(),
     client: $('f-client').value.trim(),
     service: $('f-service').value,
@@ -1246,7 +1388,8 @@ function submitRecord(evt) {
   };
   if (editingId) {
     const i = records.findIndex((r) => r.id === editingId);
-    if (i >= 0) records[i] = rec; else records.push(rec);
+    if (i < 0) { resetForm(); return; }
+    records[i] = rec;
   } else {
     records.push(rec);
   }
@@ -1258,52 +1401,73 @@ function submitRecord(evt) {
 function renderLog() {
   renderTiles();
   renderRecords();
-  renderChart();
+  if ($('panel-log').classList.contains('is-active')) renderChart();
 }
 
 /* ================= data backup ================= */
 function exportData() {
-  const blob = new Blob([JSON.stringify({ app: 'dar-desk', exportedAt: new Date().toISOString(), config, records, flow, pomo }, null, 2)],
-    { type: 'application/json' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = 'dar-desk-backup-' + todayISO().replaceAll('-', '') + '.json';
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+  const backup = {
+    app: 'dar-desk', exportedAt: new Date().toISOString(), config, records,
+    flow: flow || flowSample(), pomo: { ...pomo, remain: pomoLeft() },
+  };
+  downloadFile(JSON.stringify(backup, null, 2), 'dar-desk-backup-' + todayISO().replaceAll('-', '') + '.json', 'application/json');
 }
-function importData(file) {
+let pendingImport;
+function readJSONFile(file, errorKey, accept) {
+  if (pendingImport?.readyState === FileReader.LOADING) pendingImport.abort();
   const reader = new FileReader();
+  pendingImport = reader;
+  reader.onloadend = () => { if (pendingImport === reader) pendingImport = null; };
+  reader.onerror = () => alert(t(errorKey));
   reader.onload = () => {
-    let data = null;
-    try { data = JSON.parse(reader.result); } catch (e) { /* fallthrough */ }
-    const recs = Array.isArray(data) ? data : (data && Array.isArray(data.records) ? data.records : null);
-    if (!recs) { alert(t('alert.importBad')); return; }
+    let data;
+    try { data = JSON.parse(reader.result); }
+    catch { alert(t(errorKey)); return; }
+    accept(data);
+  };
+  reader.readAsText(file);
+}
+
+function importData(file) {
+  readJSONFile(file, 'alert.importBad', (data) => {
+    const rows = Array.isArray(data) ? data : data?.records;
+    const imported = normalizeRecords(rows);
+    const importedFlow = normalizeFlow(data?.flow);
+    if (!Array.isArray(rows) || imported.length !== rows.length ||
+        (data.flow != null && !importedFlow) ||
+        (data.config != null && (typeof data.config !== 'object' || Array.isArray(data.config))) ||
+        (data.pomo != null && (typeof data.pomo !== 'object' || Array.isArray(data.pomo)))) {
+      alert(t('alert.importBad'));
+      return;
+    }
     if (!confirm(t('confirm.import'))) return;
-    records = recs.filter((r) => r && typeof r === 'object');
+    records = imported;
+    resetForm();
     saveJSON(K.records, records);
-    if (data && data.config && typeof data.config === 'object') {
-      config = Object.assign({}, DEFAULT_CONFIG, data.config);
-      if (!Array.isArray(config.addons) || config.addons.length === 0) config.addons = DEFAULT_CONFIG.addons.slice();
+    if (data.config) {
+      config = normalizeConfig(data.config);
+      selectedAddons.clear();
+      invalidateProposal();
       saveJSON(K.config, config);
     }
-    if (data && Array.isArray(data.flow) === false && data.flow && Array.isArray(data.flow.nodes) && data.flow.nodes.length) {
-      flow = data.flow;
+    if (importedFlow) {
+      flow = importedFlow;
       saveJSON(K.flow, flow);
     }
-    if (data && data.pomo && typeof data.pomo === 'object') {
-      pomo = Object.assign({ mode: 'work', workMin: 25, breakMin: 5, remain: 1500, running: false, endAt: null, sessions: 0 }, data.pomo);
+    if (data.pomo) {
+      pomo = normalizePomo(data.pomo);
       pomo.running = false;
       pomo.endAt = null;
       pomoSave();
     }
-    renderAll();
-  };
-  reader.readAsText(file);
+    renderAll(!data.config);
+  });
 }
 function clearData() {
   if (!confirm(t('confirm.clear'))) return;
   if (!confirm(t('confirm.clear2'))) return;
   records = [];
+  resetForm();
   saveJSON(K.records, records);
   renderLog();
 }
@@ -1316,55 +1480,82 @@ function renderSettings() {
   $('s-currency').value = config.currency;
   $('s-github').value = config.github || '';
   $('s-linkedin').value = config.linkedin || '';
+}
+
+function renderAddonEditor() {
   const box = $('s-addons');
   box.textContent = '';
-  config.addons.forEach((a, i) => {
+  config.addons.forEach((a) => {
     const row = el('div', 'addon-editor-row');
     const inZh = document.createElement('input');
     inZh.className = 'input'; inZh.placeholder = t('s.addon.zh'); inZh.value = a.zh || ''; inZh.maxLength = 40;
-    inZh.addEventListener('change', () => { a.zh = inZh.value.trim(); persistConfig(); renderQuote(); });
+    inZh.setAttribute('aria-label', t('s.addon.zh'));
+    inZh.addEventListener('change', () => { a.zh = inZh.value.trim(); persistConfig(); });
     const inEn = document.createElement('input');
     inEn.className = 'input'; inEn.placeholder = t('s.addon.en'); inEn.value = a.en || ''; inEn.maxLength = 60;
-    inEn.addEventListener('change', () => { a.en = inEn.value.trim(); persistConfig(); renderQuote(); });
+    inEn.setAttribute('aria-label', t('s.addon.en'));
+    inEn.addEventListener('change', () => { a.en = inEn.value.trim(); persistConfig(); });
     const inPrice = document.createElement('input');
     inPrice.className = 'input'; inPrice.type = 'number'; inPrice.min = '0'; inPrice.step = '1'; inPrice.value = a.price;
-    inPrice.addEventListener('change', () => { a.price = Number(inPrice.value) || 0; persistConfig(); renderQuote(); });
+    inPrice.setAttribute('aria-label', t('s.addon.price'));
+    inPrice.addEventListener('change', () => {
+      if (!inPrice.validity.valid || inPrice.value === '') { inPrice.value = a.price; return; }
+      a.price = inPrice.valueAsNumber;
+      persistConfig();
+    });
     const btnDel = el('button', 'mini-btn is-danger', '✕');
     btnDel.type = 'button';
     btnDel.title = t('act.delete');
+    btnDel.setAttribute('aria-label', t('act.delete') + ' ' + addonName(a, lang));
     btnDel.addEventListener('click', () => {
-      config.addons.splice(i, 1);
-      selectedAddons.clear();
-      persistConfig(); renderSettings(); renderQuote();
+      const next = row.nextElementSibling || row.previousElementSibling;
+      config.addons.splice(config.addons.indexOf(a), 1);
+      selectedAddons.delete(a);
+      row.remove();
+      persistConfig();
+      (next?.querySelector('input') || $('s-addon-add')).focus();
     });
     row.appendChild(inZh); row.appendChild(inEn); row.appendChild(inPrice); row.appendChild(btnDel);
     box.appendChild(row);
   });
 }
 function persistConfig() {
-  saveJSON(K.config, config);
+  const saved = saveJSON(K.config, config);
+  invalidateProposal();
   renderHome();
+  renderQuote();
+  return saved;
 }
+
+let savedTimer;
 function saveSettings() {
+  for (const input of document.querySelectorAll('#panel-settings input')) {
+    if (!input.reportValidity()) return;
+  }
   config.demoBase = Number($('s-demo-base').value) || 0;
   config.hourlyRate = Number($('s-rate').value) || 0;
   config.freeRate = Number($('s-free-rate').value) || 0;
   config.currency = ($('s-currency').value.trim() || 'US$').slice(0, 6);
-  config.github = $('s-github').value.trim();
-  config.linkedin = $('s-linkedin').value.trim();
-  persistConfig();
-  renderQuote();
+  config.github = contactURL($('s-github').value);
+  config.linkedin = contactURL($('s-linkedin').value);
+  const saved = persistConfig();
+  renderSettings();
+  if (!editingId) autoAmount();
+  renderLog();
   const flash = $('s-saved');
-  flash.classList.remove('is-hidden');
-  setTimeout(() => flash.classList.add('is-hidden'), 1500);
+  clearTimeout(savedTimer);
+  flash.classList.toggle('is-hidden', !saved);
+  if (saved) savedTimer = setTimeout(() => flash.classList.add('is-hidden'), 1500);
 }
 
 /* ================= demo PoC: flow builder ================= */
 let flow = null;
 let flowFmt = 'mermaid';
 let flowSaveTimer = null;
-let mermaidLib = null;
-let mermaidTried = false;
+let mermaidPromise;
+let previewVersion = 0;
+let previewTimer;
+const NODE_TYPES = ['start', 'task', 'decision', 'end'];
 
 function flowSample() {
   const packs = {
@@ -1386,33 +1577,37 @@ function flowSample() {
   if (nodes[4]) nodes[4].next = nodes[5] ? nodes[5].id : '';
   return { title: p.title, nodes };
 }
-function loadFlow() {
-  const v = loadJSON(K.flow, null);
-  flow = (v && Array.isArray(v.nodes) && v.nodes.length && v.nodes.every((n) => n && n.id && n.type)) ? v : flowSample();
+function normalizeFlow(value) {
+  if (!Array.isArray(value?.nodes) || !value.nodes.length) return null;
+  const ids = new Set();
+  const nodes = [];
+  for (const n of value.nodes) {
+    if (!NODE_TYPES.includes(n?.type)) return null;
+    const id = typeof n.id === 'string' || typeof n.id === 'number' ? String(n.id) : '';
+    if (!id.trim() || ids.has(id)) return null;
+    ids.add(id);
+    const node = { id, type: n.type, label: typeof n.label === 'string' ? n.label : '' };
+    for (const key of ['next', 'yes', 'no']) {
+      const target = n[key] ?? '';
+      if (typeof target !== 'string' && typeof target !== 'number') return null;
+      node[key] = String(target);
+    }
+    nodes.push(node);
+  }
+  return { title: typeof value.title === 'string' ? value.title : '', nodes };
+}
+
+function flushFlow() {
+  if (flowSaveTimer === null) return;
+  clearTimeout(flowSaveTimer);
+  flowSaveTimer = null;
+  saveJSON(K.flow, flow);
 }
 function saveFlow() {
   clearTimeout(flowSaveTimer);
-  flowSaveTimer = setTimeout(() => saveJSON(K.flow, flow), 250);
+  flowSaveTimer = setTimeout(flushFlow, 250);
 }
 
-function collectFlow() {
-  const nodes = [];
-  document.querySelectorAll('#flow-nodes .flow-row').forEach((row) => {
-    const node = {
-      id: row.dataset.id,
-      type: row.querySelector('.flow-f-type').value,
-      label: row.querySelector('.flow-f-label').value.trim(),
-      next: '', yes: '', no: '',
-    };
-    const nextSel = row.querySelector('.flow-f-next');
-    const yesSel = row.querySelector('.flow-f-yes');
-    const noSel = row.querySelector('.flow-f-no');
-    if (node.type === 'decision') { node.yes = yesSel ? yesSel.value : ''; node.no = noSel ? noSel.value : ''; }
-    else if (node.type !== 'end') node.next = nextSel ? nextSel.value : '';
-    nodes.push(node);
-  });
-  flow = { title: $('flow-title').value.trim(), nodes };
-}
 function flowEdges(nodes) {
   const out = [];
   for (const n of nodes) {
@@ -1423,11 +1618,12 @@ function flowEdges(nodes) {
       out.push({ from: n.id, to: n.next, label: '' });
     }
   }
-  return out.filter((e) => nodes.some((x) => x.id === e.to));
+  const ids = new Set(nodes.map((n) => n.id));
+  return out.filter((e) => ids.has(e.to));
 }
 
 function renderFlowEditor() {
-  if (!flow) loadFlow();
+  if (!flow) flow = flowSample();
   $('flow-title').value = flow.title || '';
   const box = $('flow-nodes');
   box.textContent = '';
@@ -1444,59 +1640,81 @@ function renderFlowEditor() {
     });
     return frag;
   };
-  flow.nodes.forEach((n) => {
+  flow.nodes.forEach((n, index) => {
     const row = el('div', 'flow-row');
     row.dataset.id = n.id;
 
     const typeSel = document.createElement('select');
     typeSel.className = 'input input-sm flow-f-type';
-    ['start', 'task', 'decision', 'end'].forEach((tp) => {
+    typeSel.setAttribute('aria-label', t('demo.nodeType') + ' ' + (index + 1));
+    NODE_TYPES.forEach((tp) => {
       const o = document.createElement('option');
       o.value = tp; o.textContent = t('nt.' + tp);
       if (n.type === tp) o.selected = true;
       typeSel.appendChild(o);
     });
-    typeSel.addEventListener('change', () => { onFlowEdited(); renderFlowEditor(); });
+    typeSel.addEventListener('change', () => {
+      const target = n.type === 'decision' ? n.yes || n.no : n.next;
+      n.type = typeSel.value;
+      n.next = n.type === 'start' || n.type === 'task' ? target : '';
+      n.yes = n.type === 'decision' ? target : '';
+      n.no = '';
+      saveFlow();
+      renderFlowEditor();
+      box.children[index].querySelector('.flow-f-type').focus();
+    });
 
     const labelIn = document.createElement('input');
     labelIn.className = 'input flow-f-label';
     labelIn.value = n.label || '';
     labelIn.maxLength = 60;
     labelIn.placeholder = t('demo.nodeLabel');
-    labelIn.addEventListener('input', onFlowEdited);
+    labelIn.setAttribute('aria-label', t('demo.nodeLabel') + ' ' + (index + 1));
+    labelIn.addEventListener('input', () => {
+      n.label = labelIn.value.trim();
+      for (const option of box.querySelectorAll('.flow-next option')) {
+        if (option.value === n.id) option.textContent = n.label || n.id;
+      }
+      onFlowEdited();
+    });
 
     const nextWrap = el('div', 'flow-next');
-    const mkNext = (cls, textKey, val) => {
+    const mkNext = (key, textKey) => {
       const wrap = el('label', 'flow-next-item');
       wrap.appendChild(el('span', 'flow-next-label', t(textKey)));
       const sel = document.createElement('select');
-      sel.className = 'input input-sm ' + cls;
+      sel.className = 'input input-sm flow-f-' + key;
       sel.appendChild(others(n.id));
-      sel.value = val || '';
-      sel.addEventListener('change', onFlowEdited);
+      if (n[key] && ![...sel.options].some((o) => o.value === n[key])) {
+        sel.add(new Option(n[key], n[key]));
+      }
+      sel.value = n[key];
+      sel.addEventListener('change', () => { n[key] = sel.value; onFlowEdited(); });
       wrap.appendChild(sel);
       return wrap;
     };
     if (n.type === 'decision') {
-      nextWrap.appendChild(mkNext('flow-f-yes', 'demo.nextYes', n.yes));
-      nextWrap.appendChild(mkNext('flow-f-no', 'demo.nextNo', n.no));
+      nextWrap.appendChild(mkNext('yes', 'demo.nextYes'));
+      nextWrap.appendChild(mkNext('no', 'demo.nextNo'));
     } else if (n.type !== 'end') {
-      nextWrap.appendChild(mkNext('flow-f-next', 'demo.next', n.next));
+      nextWrap.appendChild(mkNext('next', 'demo.next'));
     }
 
     const btnDel = el('button', 'mini-btn is-danger flow-del', '✕');
     btnDel.type = 'button';
     btnDel.title = t('act.delete');
+    btnDel.setAttribute('aria-label', t('act.delete') + ' ' + (index + 1));
+    btnDel.disabled = flow.nodes.length <= 1;
     btnDel.addEventListener('click', () => {
-      if (flow.nodes.length <= 1) return;
       flow.nodes = flow.nodes.filter((x) => x.id !== n.id);
       flow.nodes.forEach((x) => {
         if (x.next === n.id) x.next = '';
         if (x.yes === n.id) x.yes = '';
         if (x.no === n.id) x.no = '';
       });
-      onFlowEdited();
+      saveFlow();
       renderFlowEditor();
+      (box.children[index] || box.lastElementChild).querySelector('.flow-f-label').focus();
     });
 
     row.appendChild(typeSel);
@@ -1509,10 +1727,8 @@ function renderFlowEditor() {
 }
 
 function onFlowEdited() {
-  collectFlow();
   saveFlow();
-  renderFlowWarnings();
-  renderFlowOutput();
+  renderFlowOutput(true);
 }
 
 function flowWarnings() {
@@ -1524,7 +1740,7 @@ function flowWarnings() {
     for (const to of targets) {
       if (to && !ids.has(to)) warns.push(t('demo.wBadTarget') + (n.label || n.id) + ' → ' + to);
     }
-    if (n.type !== 'end' && !(n.type === 'decision' ? (n.yes || n.no) : n.next)) {
+    if (targets.some((to) => !to)) {
       warns.push(t('demo.wNoNext') + (n.label || n.id));
     }
   }
@@ -1542,16 +1758,24 @@ function mermaidEsc(s) { return String(s).replace(/"/g, "'").replace(/\s+/g, ' '
 function xmlEsc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
 function csvEsc(s) { return '"' + String(s == null ? '' : s).replace(/"/g, '""') + '"'; }
 
+// Imported IDs can be Mermaid keywords or collide with draw.io's root and edge IDs.
+function diagramIds(nodes) {
+  const alias = nodes.some((n) => !/^n[a-z0-9_]+$/i.test(n.id));
+  return new Map(nodes.map((n, index) => [n.id, alias ? 'n' + (index + 1) : n.id]));
+}
+
 function genMermaid(nodes) {
+  const ids = diagramIds(nodes);
   const lines = ['flowchart TD'];
   for (const n of nodes) {
     const lab = mermaidEsc(n.label || n.id);
-    if (n.type === 'decision') lines.push('    ' + n.id + '{"' + lab + '"}');
-    else if (n.type === 'start' || n.type === 'end') lines.push('    ' + n.id + '(["' + lab + '"])');
-    else lines.push('    ' + n.id + '["' + lab + '"]');
+    const id = ids.get(n.id);
+    if (n.type === 'decision') lines.push('    ' + id + '{"' + lab + '"}');
+    else if (n.type === 'start' || n.type === 'end') lines.push('    ' + id + '(["' + lab + '"])');
+    else lines.push('    ' + id + '["' + lab + '"]');
   }
   for (const e of flowEdges(nodes)) {
-    lines.push('    ' + e.from + ' -->' + (e.label ? '|"' + mermaidEsc(e.label) + '"|' : '') + ' ' + e.to);
+    lines.push('    ' + ids.get(e.from) + ' -->' + (e.label ? '|"' + mermaidEsc(e.label) + '"|' : '') + ' ' + ids.get(e.to));
   }
   return lines.join('\n');
 }
@@ -1564,6 +1788,7 @@ const DRAWIO_STYLES = {
 };
 
 function genDrawio(nodes) {
+  const ids = diagramIds(nodes);
   const edges = flowEdges(nodes);
   const byId = Object.fromEntries(nodes.map((n) => [n.id, n]));
   const incoming = new Set(edges.map((e) => e.to));
@@ -1572,7 +1797,7 @@ function genDrawio(nodes) {
   const queue = (roots.length ? roots : nodes.slice(0, 1)).map((n) => [n, 0]);
   while (queue.length) {
     const [n, d] = queue.shift();
-    if (depth.has(n.id) || !n) continue;
+    if (!n || depth.has(n.id)) continue;
     depth.set(n.id, d);
     for (const e of edges.filter((x) => x.from === n.id)) {
       if (byId[e.to] && !depth.has(e.to)) queue.push([byId[e.to], d + 1]);
@@ -1597,12 +1822,12 @@ function genDrawio(nodes) {
   for (const n of nodes) {
     const p = pos.get(n.id);
     const h = n.type === 'decision' ? 80 : 60;
-    out.push('        <mxCell id="' + xmlEsc(n.id) + '" value="' + xmlEsc(n.label || n.id) + '" style="' + DRAWIO_STYLES[n.type] + '" vertex="1" parent="1">');
+    out.push('        <mxCell id="' + ids.get(n.id) + '" value="' + xmlEsc(n.label || n.id) + '" style="' + DRAWIO_STYLES[n.type] + '" vertex="1" parent="1">');
     out.push('          <mxGeometry x="' + p.x + '" y="' + p.y + '" width="160" height="' + h + '" as="geometry"/>');
     out.push('        </mxCell>');
   }
   edges.forEach((e, i) => {
-    out.push('        <mxCell id="e' + (i + 1) + '" value="' + xmlEsc(e.label) + '" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="' + xmlEsc(e.from) + '" target="' + xmlEsc(e.to) + '">');
+    out.push('        <mxCell id="e' + (i + 1) + '" value="' + xmlEsc(e.label) + '" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="' + ids.get(e.from) + '" target="' + ids.get(e.to) + '">');
     out.push('          <mxGeometry relative="1" as="geometry"/>');
     out.push('        </mxCell>');
   });
@@ -1625,7 +1850,8 @@ function genMd(nodes, title) {
     '| ' + [t('demo.nodeLabel'), t('demo.nodeType'), t('demo.next'), t('demo.nextYes'), t('demo.nextNo')].join(' | ') + ' |',
     '| --- | --- | --- | --- | --- |'];
   for (const n of nodes) {
-    lines.push('| ' + [n.label || n.id, t('nt.' + n.type), n.next || '—', n.yes || '—', n.no || '—'].join(' | ') + ' |');
+    lines.push('| ' + [n.label || n.id, t('nt.' + n.type), n.next || '—', n.yes || '—', n.no || '—']
+      .map((s) => s.replace(/\|/g, '\\|').replace(/[\r\n]+/g, ' ')).join(' | ') + ' |');
   }
   lines.push('', '> ' + t('demo.note'));
   return lines.join('\n');
@@ -1641,89 +1867,100 @@ function flowText() {
 }
 const FLOW_EXT = { mermaid: 'mmd', json: 'json', xml: 'xml', csv: 'csv', md: 'md' };
 
-function ensureMermaid(cb) {
-  if (mermaidLib) return cb();
-  if (mermaidTried) return;
-  mermaidTried = true;
-  import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs')
-    .then((mod) => { mermaidLib = mod.default; cb(); })
-    .catch(() => { renderFlowOutput(); });
+function cancelFlowPreview() {
+  clearTimeout(previewTimer);
+  previewVersion++;
+  $('flow-render').removeAttribute('aria-busy');
 }
 
-function renderFlowOutput() {
+async function renderFlowPreview(text, version) {
+  const box = $('flow-render');
+  try {
+    if (!mermaidPromise) {
+      mermaidPromise = import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs')
+        .catch((err) => { mermaidPromise = null; throw err; });
+    }
+    const { default: mermaid } = await mermaidPromise;
+    if (version !== previewVersion) return;
+    const dark = theme === 'dark' || (theme === 'auto' && darkScheme?.matches);
+    mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'neutral' });
+    const { svg } = await mermaid.render('flowgraph-' + version, text);
+    if (version !== previewVersion) return;
+    const doc = new DOMParser().parseFromString(svg, 'image/svg+xml');
+    if (doc.documentElement.localName !== 'svg' || doc.querySelector('parsererror')) throw new Error('Invalid SVG');
+    box.replaceChildren(doc.documentElement);
+  } catch {
+    if (version === previewVersion) box.replaceChildren(el('div', 'fine', t('demo.renderFail')));
+  } finally {
+    if (version === previewVersion) box.removeAttribute('aria-busy');
+  }
+}
+
+function renderFlowOutput(debounce = false) {
+  cancelFlowPreview();
   renderFlowWarnings();
   const text = flowText();
   $('flow-out').value = text;
   const box = $('flow-render');
-  if (flowFmt !== 'mermaid') { box.textContent = ''; box.classList.add('is-hidden'); return; }
-  box.classList.remove('is-hidden');
-  if (!mermaidLib) {
-    ensureMermaid(() => renderFlowOutput());
-    box.textContent = '';
-    if (mermaidTried && !mermaidLib) box.appendChild(el('div', 'fine', t('demo.renderFail')));
-    return;
-  }
-  try {
-    mermaidLib.initialize({ startOnLoad: false, theme: theme === 'dark' ? 'dark' : 'neutral' });
-  } catch (e) { /* keep previous config */ }
-  mermaidLib.render('flowgraph-' + Date.now(), text).then(({ svg }) => {
-    box.textContent = '';
-    const doc = new DOMParser().parseFromString(svg, 'image/svg+xml');
-    box.appendChild(doc.documentElement);
-  }).catch(() => {
-    box.textContent = '';
-    box.appendChild(el('div', 'fine', t('demo.renderFail')));
-  });
+  box.classList.toggle('is-hidden', flowFmt !== 'mermaid');
+  if (flowFmt !== 'mermaid') { box.replaceChildren(); return; }
+  if (!$('panel-demo').classList.contains('is-active')) return;
+  box.setAttribute('aria-busy', 'true');
+  if (debounce) previewTimer = setTimeout(renderFlowPreview, 150, text, previewVersion);
+  else renderFlowPreview(text, previewVersion);
 }
 
 function flowDownload() {
   const name = 'flow-' + todayISO().replaceAll('-', '') + '.' + FLOW_EXT[flowFmt];
   const type = flowFmt === 'xml' ? 'application/xml' : flowFmt === 'json' ? 'application/json' : 'text/plain';
-  const blob = new Blob([$('flow-out').value], { type: type + ';charset=utf-8' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = name;
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+  downloadFile($('flow-out').value, name, type);
 }
 function importFlow(file) {
-  const reader = new FileReader();
-  reader.onload = () => {
-    let v = null;
-    try { v = JSON.parse(reader.result); } catch (e) { /* fallthrough */ }
-    if (!v || !Array.isArray(v.nodes) || !v.nodes.length || !v.nodes.every((n) => n && n.id && n.type)) {
-      alert(t('demo.importBad'));
-      return;
-    }
-    v.nodes.forEach((n) => { n.next = n.next || ''; n.yes = n.yes || ''; n.no = n.no || ''; n.label = n.label || ''; });
-    flow = { title: v.title || '', nodes: v.nodes };
+  readJSONFile(file, 'demo.importBad', (data) => {
+    const imported = normalizeFlow(data);
+    if (!imported) { alert(t('demo.importBad')); return; }
+    flow = imported;
     saveJSON(K.flow, flow);
     renderFlowEditor();
-  };
-  reader.readAsText(file);
+  });
 }
 
 /* ================= demo PoC: pomodoro ================= */
-let pomo = loadJSON(K.pomo, { mode: 'work', workMin: 25, breakMin: 5, remain: 25 * 60, running: false, endAt: null, sessions: 0 });
-if (typeof pomo.remain !== 'number' || pomo.remain < 0) pomo.remain = 25 * 60;
+function pomoMinutes(value, mode) {
+  const work = mode === 'work';
+  const parsed = typeof value === 'string' && value.trim() ? Number(value) : value;
+  const minutes = Number.isFinite(parsed) ? parsed : (work ? 25 : 5);
+  return Math.min(work ? 180 : 60, Math.max(1, Math.round(minutes)));
+}
+
+function normalizePomo(value) {
+  const mode = value.mode === 'break' ? 'break' : 'work';
+  const workMin = pomoMinutes(value.workMin, 'work');
+  const breakMin = pomoMinutes(value.breakMin, 'break');
+  const duration = (mode === 'work' ? workMin : breakMin) * 60;
+  const remain = Math.min(duration, nonnegative(value.remain, duration));
+  const running = value.running === true && Number.isFinite(value.endAt) &&
+    value.endAt > 0 && value.endAt <= Date.now() + duration * 1000;
+  return { mode, workMin, breakMin, remain, running, endAt: running ? value.endAt : null,
+    sessions: Math.floor(nonnegative(value.sessions)) };
+}
+
+let pomo = normalizePomo(loadJSON(K.pomo, {}));
 let pomoTimer = null;
 
 function pomoDurMin() { return pomo.mode === 'work' ? pomo.workMin : pomo.breakMin; }
 function pomoSave() { saveJSON(K.pomo, pomo); }
 function pomoFmt(sec) {
-  const m = Math.floor(sec / 60), s = Math.round(sec % 60);
+  const whole = Math.ceil(sec);
+  const m = Math.floor(whole / 60), s = whole % 60;
   return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
 }
 function pomoLeft() { return pomo.running ? Math.max(0, (pomo.endAt - Date.now()) / 1000) : pomo.remain; }
 function pomoComplete() {
   if (pomo.mode === 'work') { pomo.sessions += 1; pomo.mode = 'break'; }
   else pomo.mode = 'work';
-  pomo.remain = pomoDurMin() * 60;
-  pomo.running = false;
-  pomo.endAt = null;
-  $('pomo-time').textContent = t('pomo.done');
-  pomoSave();
-  renderPomo();
+  pomoReset();
+  $('pomo-mode').textContent = t('pomo.done') + ' · ' + $('pomo-mode').textContent;
 }
 function pomoTick() {
   if (!pomo.running) return;
@@ -1731,20 +1968,27 @@ function pomoTick() {
   if (left <= 0) { pomoComplete(); return; }
   $('pomo-time').textContent = pomoFmt(left);
 }
-function pomoRenderBase() {
+function renderPomo() {
   $('pomo-work-min').value = pomo.workMin;
   $('pomo-break-min').value = pomo.breakMin;
+  $('pomo-work-min').disabled = pomo.running && pomo.mode === 'work';
+  $('pomo-break-min').disabled = pomo.running && pomo.mode === 'break';
   $('pomo-sessions').textContent = String(pomo.sessions);
-  renderPomo();
-}
-function renderPomo() {
   $('pomo-mode').textContent = t(pomo.mode === 'work' ? 'pomo.work' : 'pomo.break');
-  if (!pomo.running) $('pomo-time').textContent = pomoFmt(pomo.remain);
   $('pomo-start').textContent = pomo.running ? t('pomo.pause') : t('pomo.start');
+  if (pomo.running) {
+    if (pomoTimer === null) pomoTimer = setInterval(pomoTick, 500);
+    pomoTick();
+  } else {
+    clearInterval(pomoTimer);
+    pomoTimer = null;
+    $('pomo-time').textContent = pomoFmt(pomo.remain);
+  }
 }
 function pomoToggle() {
   if (pomo.running) {
     pomo.remain = pomoLeft();
+    if (pomo.remain <= 0) { pomoComplete(); return; }
     pomo.running = false;
     pomo.endAt = null;
   } else {
@@ -1754,7 +1998,6 @@ function pomoToggle() {
   }
   pomoSave();
   renderPomo();
-  pomoTick();
 }
 function pomoReset() {
   pomo.remain = pomoDurMin() * 60;
@@ -1765,26 +2008,28 @@ function pomoReset() {
 }
 
 /* ================= render all & init ================= */
-function renderAll() {
+function renderAll(keepSettings = false) {
   renderHome();
   renderQuote();
-  renderSettings();
+  if (!keepSettings) renderSettings();
+  renderAddonEditor();
   renderLog();
-  renderFlowEditor();
-  pomoRenderBase();
+  if ($('panel-demo').classList.contains('is-active')) renderFlowEditor();
+  renderPomo();
 }
 
 function init() {
-  applyTheme();
   applyI18n();
 
-  // tabs
+  // tabs and radio groups
+  document.querySelectorAll('[role="tablist"], [role="radiogroup"]').forEach(setupButtonGroup);
   document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.tab)));
   document.querySelectorAll('[data-nav]').forEach((b) => b.addEventListener('click', (e) => {
     e.preventDefault();
     const target = b.dataset.nav;
     if (target === 'quote' && b.dataset.svc) setQuoteService(b.dataset.svc);
     switchTab(target);
+    $('tab-' + target).focus();
   }));
 
   // top controls
@@ -1792,33 +2037,43 @@ function init() {
     lang = LANGS.includes($('lang-select').value) ? $('lang-select').value : 'zh';
     saveJSON(K.lang, lang);
     applyI18n();
-    renderAll();
+    renderAll(true);
   });
   $('btn-theme').addEventListener('click', () => {
     theme = theme === 'auto' ? 'light' : theme === 'light' ? 'dark' : 'auto';
     saveJSON(K.theme, theme);
     applyTheme();
-    if ($('panel-log').classList.contains('is-active')) renderChart();
     if ($('panel-demo').classList.contains('is-active')) renderFlowOutput();
+  });
+  darkScheme?.addEventListener?.('change', () => {
+    if (theme === 'auto' && $('panel-demo').classList.contains('is-active')) renderFlowOutput();
   });
 
   // quote
   function setQuoteService(svc) {
-    quoteService = svc === 'consult' || svc === 'free' ? svc : 'demo';
-    quoteOutlang = quoteService === 'demo' ? 'en' : 'zh';
-    $('q-outlang').value = quoteOutlang;
+    if (quoteService === svc) return;
+    quoteService = svc;
+    if (!proposalLanguageChosen) quoteOutlang = svc === 'demo' ? 'en' : 'zh';
+    invalidateProposal();
     renderQuote();
   }
   document.querySelectorAll('[data-qsvc]').forEach((b) => b.addEventListener('click', () => setQuoteService(b.dataset.qsvc)));
-  $('q-outlang').addEventListener('change', () => { quoteOutlang = $('q-outlang').value; });
-  $('q-hours').addEventListener('input', renderQuoteSummary);
+  $('q-outlang').addEventListener('change', () => {
+    quoteOutlang = $('q-outlang').value;
+    proposalLanguageChosen = true;
+    invalidateProposal();
+  });
+  $('q-hours').addEventListener('input', () => { invalidateProposal(); renderQuoteSummary(); });
   $('q-generate').addEventListener('click', generateProposal);
-  $('q-copy').addEventListener('click', copyProposal);
-  $('q-download').addEventListener('click', downloadProposal);
+  $('q-copy').addEventListener('click', () => copyOutput($('q-output'), $('q-copy')));
+  $('q-download').addEventListener('click', () => {
+    downloadFile($('q-output').value, 'proposal-' + todayISO().replaceAll('-', '') + '.md', 'text/markdown');
+  });
 
   // log form
   $('rec-form').addEventListener('submit', submitRecord);
-  $('f-cancel').addEventListener('click', resetForm);
+  $('f-cancel').addEventListener('click', () => { resetForm(); $('f-date').focus(); });
+  $('f-amount').addEventListener('input', () => { delete $('f-amount').dataset.auto; });
   $('f-service').addEventListener('change', autoAmount);
   $('f-hours').addEventListener('input', autoAmount);
   $('fl-month').addEventListener('change', renderRecords);
@@ -1836,16 +2091,28 @@ function init() {
   // settings
   $('s-addon-add').addEventListener('click', () => {
     config.addons.push({ zh: '', en: '', price: 0 });
-    persistConfig(); renderSettings(); renderQuote();
+    persistConfig();
+    renderAddonEditor();
+    $('s-addons').lastElementChild.querySelector('input').focus();
   });
   $('s-save').addEventListener('click', saveSettings);
 
   // demo: flow PoC
-  loadFlow();
-  $('flow-title').addEventListener('input', onFlowEdited);
+  flow = normalizeFlow(loadJSON(K.flow, null));
+  window.addEventListener('pagehide', () => {
+    flushFlow();
+    cancelFlowPreview();
+  });
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted && $('panel-demo').classList.contains('is-active')) renderFlowOutput();
+  });
+  $('flow-title').addEventListener('input', () => {
+    flow.title = $('flow-title').value.trim();
+    onFlowEdited();
+  });
   document.querySelectorAll('#flow-fmt .fmt-btn').forEach((b) => b.addEventListener('click', () => {
     flowFmt = b.dataset.fmt;
-    document.querySelectorAll('#flow-fmt .fmt-btn').forEach((x) => x.classList.toggle('is-active', x === b));
+    selectButton($('flow-fmt'), b);
     renderFlowOutput();
   }));
   $('flow-add').addEventListener('click', () => {
@@ -1853,6 +2120,7 @@ function init() {
     flow.nodes.push({ id, type: 'task', label: '', next: '', yes: '', no: '' });
     saveFlow();
     renderFlowEditor();
+    $('flow-nodes').lastElementChild.querySelector('.flow-f-label').focus();
   });
   $('flow-sample').addEventListener('click', () => { flow = flowSample(); saveFlow(); renderFlowEditor(); });
   $('flow-clear').addEventListener('click', () => {
@@ -1861,17 +2129,7 @@ function init() {
     saveFlow();
     renderFlowEditor();
   });
-  $('flow-copy').addEventListener('click', async () => {
-    const out = $('flow-out');
-    let ok = false;
-    try { await navigator.clipboard.writeText(out.value); ok = true; }
-    catch (e) { out.select(); try { ok = document.execCommand('copy'); } catch (e2) { ok = false; } }
-    if (ok) {
-      const btn = $('flow-copy');
-      btn.textContent = t('q.copied');
-      setTimeout(() => { btn.textContent = t('q.copy'); }, 1500);
-    }
-  });
+  $('flow-copy').addEventListener('click', () => copyOutput($('flow-out'), $('flow-copy')));
   $('flow-dl').addEventListener('click', flowDownload);
   $('flow-import').addEventListener('click', () => $('flow-file').click());
   $('flow-file').addEventListener('change', (e) => {
@@ -1880,20 +2138,22 @@ function init() {
   });
 
   // demo: pomodoro PoC
-  pomoRenderBase();
   $('pomo-start').addEventListener('click', pomoToggle);
   $('pomo-reset').addEventListener('click', pomoReset);
-  $('pomo-work-min').addEventListener('change', () => {
-    pomo.workMin = Math.min(180, Math.max(1, Number($('pomo-work-min').value) || 25));
-    if (pomo.mode === 'work' && !pomo.running) pomo.remain = pomo.workMin * 60;
-    pomoSave(); renderPomo();
+  for (const mode of ['work', 'break']) {
+    const input = $('pomo-' + mode + '-min');
+    input.addEventListener('change', () => {
+      pomo[mode + 'Min'] = pomoMinutes(input.valueAsNumber, mode);
+      if (pomo.mode === mode && !pomo.running) pomo.remain = pomoDurMin() * 60;
+      pomoSave();
+      renderPomo();
+    });
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { flushFlow(); return; }
+    pomoTick();
+    if ($('panel-log').classList.contains('is-active')) { renderTiles(); renderChart(); }
   });
-  $('pomo-break-min').addEventListener('change', () => {
-    pomo.breakMin = Math.min(60, Math.max(1, Number($('pomo-break-min').value) || 5));
-    if (pomo.mode === 'break' && !pomo.running) pomo.remain = pomo.breakMin * 60;
-    pomoSave(); renderPomo();
-  });
-  pomoTimer = setInterval(pomoTick, 500);
 
   // chart resize
   let rz = null;

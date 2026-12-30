@@ -14,15 +14,15 @@
   <div class="topbar-inner">
     <a class="brand" href="#home" data-nav="home">
       <span class="brand-mark" aria-hidden="true">D</span>
-      <span class="brand-text">Dar Desk<span class="brand-sub" data-i18n="brand.tag"></span></span>
+      <span class="brand-text" id="brand-name">Dar Desk<span class="brand-sub" data-i18n="brand.tag"></span></span>
     </a>
-    <nav class="tabs" aria-label="main">
-      <button class="tab is-active" data-tab="home" data-i18n="nav.home"></button>
-      <button class="tab" data-tab="quote" data-i18n="nav.quote"></button>
-      <button class="tab" data-tab="demo" data-i18n="demo.nav"></button>
-      <button class="tab" data-tab="log" data-i18n="nav.log"></button>
-      <button class="tab" data-tab="settings" data-i18n="nav.settings"></button>
-    </nav>
+    <div class="tabs" role="tablist" aria-labelledby="brand-name">
+      <button class="tab is-active" role="tab" id="tab-home" aria-controls="panel-home" data-tab="home" data-i18n="nav.home"></button>
+      <button class="tab" role="tab" id="tab-quote" aria-controls="panel-quote" data-tab="quote" data-i18n="nav.quote"></button>
+      <button class="tab" role="tab" id="tab-demo" aria-controls="panel-demo" data-tab="demo" data-i18n="demo.nav"></button>
+      <button class="tab" role="tab" id="tab-log" aria-controls="panel-log" data-tab="log" data-i18n="nav.log"></button>
+      <button class="tab" role="tab" id="tab-settings" aria-controls="panel-settings" data-tab="settings" data-i18n="nav.settings"></button>
+    </div>
     <div class="topbar-controls">
       <select id="lang-select" class="chip lang-select" aria-label="Language">
         <option value="zh">繁中</option>
@@ -36,9 +36,10 @@
 </header>
 
 <main class="wrap">
+  <p id="storage-warning" role="alert" data-i18n="alert.storage" hidden></p>
 
   <!-- ============ HOME ============ -->
-  <section class="panel is-active" id="panel-home">
+  <section class="panel is-active" id="panel-home" role="tabpanel" aria-labelledby="tab-home" tabindex="0">
 
     <div class="hero card">
       <span class="badge"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="hero.badge"></span></span>
@@ -117,33 +118,33 @@
   </section>
 
   <!-- ============ QUOTE ============ -->
-  <section class="panel" id="panel-quote">
+  <section class="panel" id="panel-quote" role="tabpanel" aria-labelledby="tab-quote" tabindex="0">
     <h1 class="panel-title" data-i18n="q.title"></h1>
     <p class="panel-sub" data-i18n="q.sub"></p>
 
     <div class="grid-quote">
       <div class="card">
-        <label class="field-label" for="q-service" data-i18n="q.service"></label>
-        <div class="seg" id="q-service" role="radiogroup">
-          <button class="seg-btn is-active" data-qsvc="demo" data-i18n="q.svc.demo"></button>
-          <button class="seg-btn" data-qsvc="consult" data-i18n="q.svc.consult"></button>
-          <button class="seg-btn" data-qsvc="free" data-i18n="q.svc.free"></button>
+        <p class="field-label" id="q-service-label" data-i18n="q.service"></p>
+        <div class="seg" id="q-service" role="radiogroup" aria-labelledby="q-service-label">
+          <button class="seg-btn is-active" role="radio" data-qsvc="demo" data-i18n="q.svc.demo"></button>
+          <button class="seg-btn" role="radio" data-qsvc="consult" data-i18n="q.svc.consult"></button>
+          <button class="seg-btn" role="radio" data-qsvc="free" data-i18n="q.svc.free"></button>
         </div>
 
         <div id="q-demo-block">
-          <p class="field-label" data-i18n="q.scope"></p>
-          <div id="q-addons" class="addon-list"></div>
+          <p class="field-label" id="q-scope-label" data-i18n="q.scope"></p>
+          <div id="q-addons" class="addon-list" role="group" aria-labelledby="q-scope-label"></div>
         </div>
 
         <div id="q-consult-block" class="is-hidden">
           <label class="field-label" for="q-hours" data-i18n="q.hours"></label>
           <div class="hours-row">
-            <input type="number" id="q-hours" min="0.5" step="0.5" value="1">
+            <input type="number" id="q-hours" min="0.5" step="0.5" value="1" required>
             <span class="hours-unit" id="q-hours-unit"></span>
           </div>
           <div id="q-topics-wrap">
-            <p class="field-label" data-i18n="q.topics"></p>
-            <div class="topic-list" id="q-topics"></div>
+            <p class="field-label" id="q-topics-label" data-i18n="q.topics"></p>
+            <div class="topic-list" id="q-topics" role="group" aria-labelledby="q-topics-label"></div>
           </div>
         </div>
       </div>
@@ -151,7 +152,7 @@
       <div class="card q-side">
         <h2 class="card-title" data-i18n="q.summary"></h2>
         <div id="q-summary-lines" class="summary-lines"></div>
-        <div class="summary-total">
+        <div class="summary-total" role="status">
           <span data-i18n="q.total"></span>
           <strong id="q-total"></strong>
         </div>
@@ -164,7 +165,7 @@
           <option value="ja">日本語</option>
         </select>
 
-        <button id="q-generate" class="btn btn-primary btn-block" data-i18n="q.generate"></button>
+        <button id="q-generate" class="btn btn-primary btn-block" aria-controls="q-output-wrap" aria-expanded="false" data-i18n="q.generate"></button>
 
         <div id="q-output-wrap" class="is-hidden">
           <label class="field-label" for="q-output" data-i18n="q.output"></label>
@@ -180,7 +181,7 @@
   </section>
 
   <!-- ============ DEMO / POC ============ -->
-  <section class="panel" id="panel-demo">
+  <section class="panel" id="panel-demo" role="tabpanel" aria-labelledby="tab-demo" tabindex="0">
     <h1 class="panel-title" data-i18n="demo.title"></h1>
     <p class="panel-sub" data-i18n="demo.sub"></p>
 
@@ -215,21 +216,21 @@
           <button id="flow-sample" class="btn btn-ghost" data-i18n="demo.sample"></button>
           <button id="flow-clear" class="btn btn-danger" data-i18n="demo.clear"></button>
         </div>
-        <div id="flow-warnings" class="flow-warnings"></div>
+        <div id="flow-warnings" class="flow-warnings" role="status"></div>
       </div>
 
       <div class="card">
-        <h2 class="card-title" data-i18n="demo.outputTitle"></h2>
-        <div class="fmt-tabs" id="flow-fmt" role="radiogroup">
-          <button class="fmt-btn is-active" data-fmt="mermaid" data-i18n="fmt.mermaid"></button>
-          <button class="fmt-btn" data-fmt="json">JSON</button>
-          <button class="fmt-btn" data-fmt="xml" data-i18n="fmt.xml"></button>
-          <button class="fmt-btn" data-fmt="csv">CSV</button>
-          <button class="fmt-btn" data-fmt="md" data-i18n="fmt.md"></button>
+        <h2 class="card-title" id="flow-output-title" data-i18n="demo.outputTitle"></h2>
+        <div class="fmt-tabs" id="flow-fmt" role="radiogroup" aria-labelledby="flow-output-title">
+          <button class="fmt-btn is-active" role="radio" data-fmt="mermaid" data-i18n="fmt.mermaid"></button>
+          <button class="fmt-btn" role="radio" data-fmt="json">JSON</button>
+          <button class="fmt-btn" role="radio" data-fmt="xml" data-i18n="fmt.xml"></button>
+          <button class="fmt-btn" role="radio" data-fmt="csv">CSV</button>
+          <button class="fmt-btn" role="radio" data-fmt="md" data-i18n="fmt.md"></button>
         </div>
         <div id="flow-out-area">
           <div id="flow-render" class="flow-render"></div>
-          <textarea id="flow-out" class="input flow-out" rows="14" readonly spellcheck="false"></textarea>
+          <textarea id="flow-out" class="input flow-out" aria-labelledby="flow-output-title" rows="14" readonly spellcheck="false"></textarea>
         </div>
         <div class="output-actions">
           <button id="flow-copy" class="btn btn-soft" data-i18n="q.copy"></button>
@@ -246,8 +247,8 @@
       <p class="fine" style="margin:0 0 14px" data-i18n="pomo.sub"></p>
       <div class="pomo-row">
         <div class="pomo-face">
-          <span id="pomo-mode" class="pill pill-active">—</span>
-          <span id="pomo-time" class="pomo-time">25:00</span>
+          <span id="pomo-mode" class="pill pill-active" role="status">—</span>
+          <span id="pomo-time" class="pomo-time" role="timer" aria-labelledby="pomo-mode">25:00</span>
         </div>
         <div class="pomo-ctrls">
           <div class="pomo-btns">
@@ -269,8 +270,8 @@
   </section>
 
   <!-- ============ LOG ============ -->
-  <section class="panel" id="panel-log">
-    <h1 class="panel-title" data-i18n="l.title"></h1>
+  <section class="panel" id="panel-log" role="tabpanel" aria-labelledby="tab-log" tabindex="0">
+    <h1 class="panel-title" id="log-title" data-i18n="l.title"></h1>
     <p class="panel-sub" data-i18n="l.sub"></p>
 
     <div class="tile-row" id="tile-row">
@@ -281,17 +282,17 @@
     </div>
 
     <div class="card">
-      <h2 class="card-title" data-i18n="chart.title"></h2>
+      <h2 class="card-title" id="chart-title" data-i18n="chart.title"></h2>
       <div class="chart-box" id="chart-box">
-        <svg id="chart" height="190" role="img" aria-label="monthly income"></svg>
-        <div id="chart-tip" class="chart-tip" hidden></div>
+        <svg id="chart" height="190" role="group" aria-labelledby="chart-title"></svg>
+        <div id="chart-tip" class="chart-tip" aria-hidden="true" hidden></div>
       </div>
     </div>
 
     <div class="card">
       <h2 class="card-title" id="form-title" data-i18n="form.addTitle"></h2>
       <form id="rec-form" class="rec-form" autocomplete="off">
-        <label class="fld"><span data-i18n="f.date"></span><input type="date" id="f-date" class="input" required></label>
+        <label class="fld"><span data-i18n="f.date"></span><input type="date" id="f-date" class="input" max="9999-12-31" required></label>
         <label class="fld"><span data-i18n="f.client"></span><input type="text" id="f-client" class="input" maxlength="40" placeholder="—"></label>
         <label class="fld"><span data-i18n="f.service"></span>
           <select id="f-service" class="input">
@@ -333,7 +334,7 @@
         </label>
       </div>
       <div class="table-scroll">
-        <table class="rec-table" id="rec-table">
+        <table class="rec-table" id="rec-table" aria-labelledby="log-title">
           <thead>
             <tr>
               <th data-i18n="th.date"></th>
@@ -348,7 +349,7 @@
           </thead>
           <tbody id="rec-tbody"></tbody>
         </table>
-        <p class="empty" id="rec-empty" data-i18n="l.empty"></p>
+        <p class="empty" id="rec-empty" role="status" data-i18n="l.empty"></p>
       </div>
     </div>
 
@@ -364,15 +365,15 @@
   </section>
 
   <!-- ============ SETTINGS ============ -->
-  <section class="panel" id="panel-settings">
+  <section class="panel" id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" tabindex="0">
     <h1 class="panel-title" data-i18n="s.title"></h1>
 
     <div class="card">
       <h2 class="card-title" data-i18n="s.prices"></h2>
       <div class="set-grid">
-        <label class="fld"><span data-i18n="s.demoBase"></span><input type="number" id="s-demo-base" class="input" min="0" step="1"></label>
-        <label class="fld"><span data-i18n="s.rate"></span><input type="number" id="s-rate" class="input" min="0" step="1"></label>
-        <label class="fld"><span data-i18n="s.freeRate"></span><input type="number" id="s-free-rate" class="input" min="0" step="1"></label>
+        <label class="fld"><span data-i18n="s.demoBase"></span><input type="number" id="s-demo-base" class="input" min="0" step="1" required></label>
+        <label class="fld"><span data-i18n="s.rate"></span><input type="number" id="s-rate" class="input" min="0" step="1" required></label>
+        <label class="fld"><span data-i18n="s.freeRate"></span><input type="number" id="s-free-rate" class="input" min="0" step="1" required></label>
         <label class="fld"><span data-i18n="s.currency"></span><input type="text" id="s-currency" class="input" maxlength="6"></label>
       </div>
     </div>
@@ -387,15 +388,15 @@
     <div class="card">
       <h2 class="card-title" data-i18n="s.contact"></h2>
       <div class="set-grid">
-        <label class="fld"><span data-i18n="s.github"></span><input type="url" id="s-github" class="input" placeholder="https://github.com/tboydar"></label>
-        <label class="fld"><span data-i18n="s.linkedin"></span><input type="url" id="s-linkedin" class="input" placeholder="https://www.linkedin.com/..."></label>
+        <label class="fld"><span data-i18n="s.github"></span><input type="url" id="s-github" class="input" pattern="[Hh][Tt][Tt][Pp][Ss]?://.+" placeholder="https://github.com/tboydar"></label>
+        <label class="fld"><span data-i18n="s.linkedin"></span><input type="url" id="s-linkedin" class="input" pattern="[Hh][Tt][Tt][Pp][Ss]?://.+" placeholder="https://www.linkedin.com/..."></label>
       </div>
       <p class="fine" data-i18n="s.contactHint"></p>
     </div>
 
     <div class="card">
       <button id="s-save" class="btn btn-primary" data-i18n="s.save"></button>
-      <span id="s-saved" class="saved-flash is-hidden" data-i18n="s.saved"></span>
+      <span id="s-saved" class="saved-flash is-hidden" role="status" data-i18n="s.saved"></span>
     </div>
   </section>
 
