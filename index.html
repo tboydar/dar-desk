@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muse Desk — AI 諮詢服務工作台</title>
+<title>Dar Desk — AI 諮詢服務工作台</title>
 <meta name="description" content="報價試算、提案產生器、工作紀錄與收入統計。純前端工具，資料只留在你的瀏覽器。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
 <link rel="stylesheet" href="style.css">
@@ -13,8 +13,8 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#home" data-nav="home">
-      <span class="brand-mark" aria-hidden="true">M</span>
-      <span class="brand-text">Muse Desk<span class="brand-sub" data-i18n="brand.tag"></span></span>
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span class="brand-text">Dar Desk<span class="brand-sub" data-i18n="brand.tag"></span></span>
     </a>
     <nav class="tabs" aria-label="main">
       <button class="tab is-active" data-tab="home" data-i18n="nav.home"></button>
@@ -56,7 +56,7 @@
       </ul>
     </div>
 
-    <div class="grid-2">
+    <div class="grid-3">
       <div class="card svc-card">
         <div class="svc-head">
           <span class="svc-ico" aria-hidden="true">⌨️</span>
@@ -78,6 +78,17 @@
         </div>
         <p class="svc-desc" data-i18n="svc.b.desc"></p>
         <button class="btn btn-soft" data-nav="quote" data-svc="consult" data-i18n="svc.b.cta"></button>
+      </div>
+      <div class="card svc-card">
+        <div class="svc-head">
+          <span class="svc-ico" aria-hidden="true">💬</span>
+          <div>
+            <h3 data-i18n="svc.c.name"></h3>
+            <p class="svc-price" id="home-free-rate"></p>
+          </div>
+        </div>
+        <p class="svc-desc" data-i18n="svc.c.desc"></p>
+        <button class="btn btn-soft" data-nav="quote" data-svc="free" data-i18n="svc.c.cta"></button>
       </div>
     </div>
 
@@ -104,6 +115,7 @@
         <div class="seg" id="q-service" role="radiogroup">
           <button class="seg-btn is-active" data-qsvc="demo" data-i18n="q.svc.demo"></button>
           <button class="seg-btn" data-qsvc="consult" data-i18n="q.svc.consult"></button>
+          <button class="seg-btn" data-qsvc="free" data-i18n="q.svc.free"></button>
         </div>
 
         <div id="q-demo-block">
@@ -117,8 +129,10 @@
             <input type="number" id="q-hours" min="0.5" step="0.5" value="1">
             <span class="hours-unit" id="q-hours-unit"></span>
           </div>
-          <p class="field-label" data-i18n="q.topics"></p>
-          <div class="topic-list" id="q-topics"></div>
+          <div id="q-topics-wrap">
+            <p class="field-label" data-i18n="q.topics"></p>
+            <div class="topic-list" id="q-topics"></div>
+          </div>
         </div>
       </div>
 
@@ -180,6 +194,7 @@
           <select id="f-service" class="input">
             <option value="demo" data-i18n="q.svc.demo"></option>
             <option value="consult" data-i18n="q.svc.consult"></option>
+            <option value="free" data-i18n="q.svc.free"></option>
             <option value="other" data-i18n="f.other"></option>
           </select>
         </label>
@@ -254,6 +269,7 @@
       <div class="set-grid">
         <label class="fld"><span data-i18n="s.demoBase"></span><input type="number" id="s-demo-base" class="input" min="0" step="1"></label>
         <label class="fld"><span data-i18n="s.rate"></span><input type="number" id="s-rate" class="input" min="0" step="1"></label>
+        <label class="fld"><span data-i18n="s.freeRate"></span><input type="number" id="s-free-rate" class="input" min="0" step="1"></label>
         <label class="fld"><span data-i18n="s.currency"></span><input type="text" id="s-currency" class="input" maxlength="6"></label>
       </div>
     </div>
@@ -284,7 +300,7 @@
 
 <footer class="footer">
   <p data-i18n="footer.privacy"></p>
-  <p><a href="https://github.com/tboydar/muse-desk" target="_blank" rel="noopener" data-i18n="footer.repo"></a></p>
+  <p><a href="https://github.com/tboydar/dar-desk" target="_blank" rel="noopener" data-i18n="footer.repo"></a></p>
 </footer>
 
 <script src="app.js"></script>

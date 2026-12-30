@@ -161,10 +161,12 @@ a { color: var(--accent); }
 
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .grid-2 .card { margin-bottom: 0; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.grid-3 .card { margin-bottom: 0; }
 .grid-quote { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
 .grid-quote .card { margin-bottom: 0; }
 @media (max-width: 760px) {
-  .grid-2, .grid-quote { grid-template-columns: 1fr; }
+  .grid-2, .grid-3, .grid-quote { grid-template-columns: 1fr; }
   .tabs { gap: 0; }
   .tab { padding: 7px 9px; font-size: 14px; }
   .brand-sub { display: none; }
@@ -277,7 +279,7 @@ select.input { cursor: pointer; }
 /* ---------- quote ---------- */
 .seg {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 4px;
   background: var(--page);
   border: 1px solid var(--border);

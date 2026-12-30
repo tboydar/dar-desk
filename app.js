@@ -1,27 +1,29 @@
-/* Muse Desk — client-side workbench. No server, no tracking.
+/* Dar Desk — client-side workbench. No server, no tracking.
    All user data lives in localStorage only. */
 'use strict';
 
 /* ================= i18n ================= */
 const I18N = {
   zh: {
-    'doc.title': 'Muse Desk — AI 諮詢服務工作台',
+    'doc.title': 'Dar Desk — AI 諮詢服務工作台',
     'brand.tag': 'AI 諮詢服務工作台',
     'nav.home': '服務', 'nav.quote': '報價器', 'nav.log': '工作紀錄', 'nav.settings': '設定',
     'hero.badge': '接受委託中',
     'hero.title': '把想法變成可跑的東西',
-    'hero.sub': '我是 Dar，19 年軟體經驗的 Staff Engineer／Tech Lead。英文文字溝通做 demo；中文語音／視訊聊技術。',
+    'hero.sub': '我是 Dar，19+ 年經驗的 Staff Engineer／Tech Lead，專注 AI 應用與軟體架構。英文文字溝通做 demo／PoC；中文語音／視訊聊技術。',
     'hero.cta.quote': '開始試算', 'hero.cta.contact': 'GitHub 聯絡',
     'cred.title': '背景速覽',
-    'cred.1': '19 年軟體開發經驗',
+    'cred.1': '19+ 年軟體開發經驗',
     'cred.2': 'Staff Engineer／Tech Lead，帶領 5–8 人團隊',
     'cred.3': 'RAG 與語音 AI 產品上線',
     'cred.4': '半導體 AI／ML 平台 SRE',
-    'cred.5': 'GCP 成本優化 −39%',
+    'cred.5': '以 CTO 身分為新創節省約 39% GCP 帳單',
     'svc.a.name': '英文 Demo 衝刺', 'svc.a.cta': '試算這個服務',
-    'svc.a.desc': '以英文非同步文字溝通。先確認範圍與報價，再交付一個小而可跑的 demo。',
+    'svc.a.desc': '以英文非同步文字溝通。先確認範圍與報價，再交付 demo／PoC；不含部署與維運。',
     'svc.b.name': '中文技術對話', 'svc.b.cta': '試算這個服務',
-    'svc.b.desc': '語音或視訊，用中文聊 AI／LLM、軟體架構、職涯，或單純聊聊。',
+    'svc.b.desc': '語音或視訊，用中文聊 AI、軟體架構、領導管理、職涯。',
+    'svc.c.name': '自由聊', 'svc.c.cta': '試算這個服務',
+    'svc.c.desc': '開放式對話，任何主題都歡迎——語音或視訊。',
     'bound.title': '服務邊界',
     'bound.1': '先確認範圍與報價，才開始動工',
     'bound.2': 'Demo 服務為文字溝通，不含語音通話',
@@ -30,13 +32,13 @@ const I18N = {
     'q.title': '報價試算',
     'q.sub': '選服務、勾範圍，立刻算出金額並產生提案文字，複製後即可送出。',
     'q.service': '服務類型',
-    'q.svc.demo': '英文 Demo 衝刺', 'q.svc.consult': '中文技術對話',
+    'q.svc.demo': '英文 Demo 衝刺', 'q.svc.consult': '中文技術對話', 'q.svc.free': '自由聊',
     'q.scope': '範圍項目',
     'q.base.name': '基礎：小而可跑的 demo（含一個核心流程）',
     'q.base.tag': '已含',
     'q.hours': '預計時數', 'q.unit': '小時',
     'q.topics': '主題（可複選）',
-    'topic.ai': 'AI／LLM', 'topic.arch': '軟體架構', 'topic.career': '職涯', 'topic.chat': '自由聊',
+    'topic.ai': 'AI／LLM', 'topic.arch': '軟體架構', 'topic.leadership': '領導／帶團隊', 'topic.career': '職涯',
     'q.summary': '金額試算', 'q.total': '預估總額',
     'q.outlang': '提案語言',
     'q.generate': '產生提案文字',
@@ -63,7 +65,7 @@ const I18N = {
     'data.export': '匯出 JSON', 'data.import': '匯入 JSON', 'data.clear': '清除全部紀錄',
     's.title': '設定',
     's.prices': '價格',
-    's.demoBase': 'Demo 基本價（US$）', 's.rate': '諮詢每小時（US$）', 's.currency': '幣別標示',
+    's.demoBase': 'Demo 基本價（US$）', 's.rate': '中文對話每小時（US$）', 's.freeRate': '自由聊每小時（US$）', 's.currency': '幣別標示',
     's.addons': 'Demo 加購項目範本',
     's.addonsHint': '這些項目會出現在報價器的勾選清單，價格與名稱都可以改。',
     's.addon.zh': '中文名稱', 's.addon.en': '英文名稱', 's.addon.price': '價格 US$',
@@ -78,26 +80,28 @@ const I18N = {
     'confirm.import': '匯入會覆蓋現有的紀錄與設定，確定繼續？',
     'confirm.clear': '確定要刪除所有工作紀錄？此動作無法復原。',
     'confirm.clear2': '再次確認：真的要刪除所有紀錄嗎？',
-    'alert.importBad': '這個檔案不是有效的 Muse Desk 備份（需要 JSON 且含 records 陣列）。',
+    'alert.importBad': '這個檔案不是有效的 Dar Desk 備份（需要 JSON 且含 records 陣列）。',
   },
   en: {
-    'doc.title': 'Muse Desk — AI Consulting Workbench',
+    'doc.title': 'Dar Desk — AI Consulting Workbench',
     'brand.tag': 'AI Consulting Workbench',
     'nav.home': 'Services', 'nav.quote': 'Quote', 'nav.log': 'Sessions', 'nav.settings': 'Settings',
     'hero.badge': 'Open for requests',
     'hero.title': 'Turn ideas into something that runs',
-    'hero.sub': "I'm Dar — a Staff Engineer / Tech Lead with 19 years of experience. English text-based demo builds; Chinese voice/video tech chats.",
+    'hero.sub': "I'm Dar — a Staff Engineer / Tech Lead with 19+ years, focused on AI applications and software architecture. English text-based demos/PoCs; Chinese voice/video tech calls.",
     'hero.cta.quote': 'Estimate a project', 'hero.cta.contact': 'GitHub',
     'cred.title': 'Background',
-    'cred.1': '19 years of software development',
+    'cred.1': '19+ years of software development',
     'cred.2': 'Staff Engineer / Tech Lead leading teams of 5–8',
     'cred.3': 'Shipped RAG and voice AI products',
     'cred.4': 'SRE for a semiconductor AI/ML platform',
-    'cred.5': 'GCP cost optimization −39%',
+    'cred.5': "Cut a startup's GCP bill ~39% as CTO",
     'svc.a.name': 'English demo sprint', 'svc.a.cta': 'Estimate this service',
-    'svc.a.desc': 'Async text communication in English. We confirm scope and a quote first, then I deliver a small, runnable demo.',
+    'svc.a.desc': 'Async written English. Scope and quote confirmed first, then a demo/PoC — no deployment or maintenance.',
     'svc.b.name': 'Chinese tech conversation', 'svc.b.cta': 'Estimate this service',
-    'svc.b.desc': 'Voice or video, in Chinese — talk AI/LLM, software architecture, career, or anything else.',
+    'svc.b.desc': 'Voice or video, in Chinese — AI, architecture, leadership, career.',
+    'svc.c.name': 'Free talk', 'svc.c.cta': 'Estimate this service',
+    'svc.c.desc': 'Open conversation, any topic — voice or video.',
     'bound.title': 'Scope & boundaries',
     'bound.1': 'Work starts only after scope and quote are confirmed',
     'bound.2': 'Demo service is text-only — no calls',
@@ -106,13 +110,13 @@ const I18N = {
     'q.title': 'Quote estimator',
     'q.sub': 'Pick a service, check the scope items, get a price and ready-to-send proposal text.',
     'q.service': 'Service type',
-    'q.svc.demo': 'English demo sprint', 'q.svc.consult': 'Chinese tech conversation',
+    'q.svc.demo': 'English demo sprint', 'q.svc.consult': 'Chinese tech conversation', 'q.svc.free': 'Free talk',
     'q.scope': 'Scope items',
     'q.base.name': 'Base: one small, runnable demo (core flow)',
     'q.base.tag': 'included',
     'q.hours': 'Planned hours', 'q.unit': 'hours',
     'q.topics': 'Topics (pick any)',
-    'topic.ai': 'AI / LLM', 'topic.arch': 'Software architecture', 'topic.career': 'Career', 'topic.chat': 'Free-form chat',
+    'topic.ai': 'AI / LLM', 'topic.arch': 'Software architecture', 'topic.leadership': 'Leadership', 'topic.career': 'Career',
     'q.summary': 'Price summary', 'q.total': 'Estimated total',
     'q.outlang': 'Proposal language',
     'q.generate': 'Generate proposal text',
@@ -139,7 +143,7 @@ const I18N = {
     'data.export': 'Export JSON', 'data.import': 'Import JSON', 'data.clear': 'Erase all records',
     's.title': 'Settings',
     's.prices': 'Pricing',
-    's.demoBase': 'Demo base price (US$)', 's.rate': 'Consulting hourly rate (US$)', 's.currency': 'Currency label',
+    's.demoBase': 'Demo base price (US$)', 's.rate': 'Chinese call hourly rate (US$)', 's.freeRate': 'Free talk hourly rate (US$)', 's.currency': 'Currency label',
     's.addons': 'Demo add-on templates',
     's.addonsHint': 'These items appear in the quote checklist; names and prices are editable.',
     's.addon.zh': 'Name (zh)', 's.addon.en': 'Name (en)', 's.addon.price': 'Price US$',
@@ -154,7 +158,7 @@ const I18N = {
     'confirm.import': 'Importing replaces existing records and settings. Continue?',
     'confirm.clear': 'Delete all session records? This cannot be undone.',
     'confirm.clear2': 'Confirm again: really erase all records?',
-    'alert.importBad': 'This file is not a valid Muse Desk backup (need JSON with a records array).',
+    'alert.importBad': 'This file is not a valid Dar Desk backup (need JSON with a records array).',
   },
 };
 
@@ -162,6 +166,7 @@ const I18N = {
 const DEFAULT_CONFIG = {
   demoBase: 6,
   hourlyRate: 66,
+  freeRate: 168,
   currency: 'US$',
   github: 'https://github.com/tboydar',
   linkedin: '',
@@ -174,7 +179,19 @@ const DEFAULT_CONFIG = {
   ],
 };
 
-const K = { records: 'musedesk.v1.records', config: 'musedesk.v1.config', lang: 'musedesk.v1.lang', theme: 'musedesk.v1.theme' };
+const K = { records: 'dardesk.v1.records', config: 'dardesk.v1.config', lang: 'dardesk.v1.lang', theme: 'dardesk.v1.theme' };
+
+// migrate data saved under the pre-rename muse-desk keys (old keys stay as backup)
+(function migrateLegacyKeys() {
+  try {
+    for (const k of Object.keys(K)) {
+      const legacy = k.replace('dardesk.v1.', 'musedesk.v1.');
+      if (localStorage.getItem(k) == null && localStorage.getItem(legacy) != null) {
+        localStorage.setItem(k, localStorage.getItem(legacy));
+      }
+    }
+  } catch (e) { /* private mode etc. */ }
+})();
 
 function loadJSON(key, fallback) {
   try {
@@ -246,6 +263,7 @@ function renderHome() {
   const base = fmtMoney(config.demoBase);
   $('home-demo-price').textContent = lang === 'zh' ? base + ' 起' : 'from ' + base;
   $('home-rate').textContent = fmtMoney(config.hourlyRate) + ' / ' + t('q.unit');
+  $('home-free-rate').textContent = fmtMoney(config.freeRate) + ' / ' + t('q.unit');
   const gh = $('hero-link-github');
   if (config.github) gh.href = config.github;
   const li = $('hero-link-linkedin');
@@ -266,6 +284,7 @@ function renderQuote() {
   const isDemo = quoteService === 'demo';
   $('q-demo-block').classList.toggle('is-hidden', !isDemo);
   $('q-consult-block').classList.toggle('is-hidden', isDemo);
+  $('q-topics-wrap').classList.toggle('is-hidden', quoteService === 'free');
   if (isDemo) { quoteOutlang = $('q-outlang').value === 'zh' ? 'zh' : 'en'; }
   $('q-outlang').value = quoteOutlang;
 
@@ -298,7 +317,7 @@ function renderQuote() {
 
   const topicsBox = $('q-topics');
   topicsBox.textContent = '';
-  ['ai', 'arch', 'career', 'chat'].forEach((key) => {
+  ['ai', 'arch', 'leadership', 'career'].forEach((key) => {
     const lab = el('label', 'topic-item');
     const cb = document.createElement('input');
     cb.type = 'checkbox';
@@ -327,10 +346,11 @@ function quoteTotals() {
     return { lines, total };
   }
   const hours = Math.max(0, Number($('q-hours').value) || 0);
-  const total = Math.round(hours * (Number(config.hourlyRate) || 0));
+  const rate = quoteService === 'free' ? config.freeRate : config.hourlyRate;
+  const total = Math.round(hours * (Number(rate) || 0));
   return {
     lines: [
-      [t('q.svc.consult') + ' × ' + hours + ' ' + t('q.unit'), total],
+      [serviceName(quoteService) + ' × ' + hours + ' ' + t('q.unit'), total],
     ],
     total,
   };
@@ -426,6 +446,45 @@ function generateProposal() {
       '- The slot is confirmed once the topics are agreed.',
       '',
     ];
+  } else if (quoteService === 'free' && l === 'en') {
+    const hours = Math.max(0, Number($('q-hours').value) || 0);
+    text = [
+      'Hi! Here is the plan for our free-talk session.',
+      '',
+      'Format: voice or video call, online — any topic you like',
+      'Planned time: ' + hours + ' ' + t('q.unit'),
+      'Rate: ' + fmtMoney(config.freeRate) + ' per hour  →  estimated total ' + fmtMoney(total),
+      '',
+      'How we start',
+      '1. Pick a time.',
+      '2. We talk over voice or video.',
+      '3. Nothing to prepare — bring any question or topic.',
+      '',
+      'Please note',
+      '- Prices are in USD; the final charge follows the actual time.',
+      '- The slot is confirmed once the time is agreed.',
+      '',
+    ];
+  } else if (quoteService === 'free' && l === 'zh') {
+    const hours = Math.max(0, Number($('q-hours').value) || 0);
+    text = [
+      '你好！以下是我們自由聊的安排與報價：',
+      '',
+      '主題：開放式對話，任何主題都歡迎',
+      '方式：語音或視訊，線上進行',
+      '預計時間：' + hours + ' ' + t('q.unit'),
+      '費率：' + fmtMoney(config.freeRate) + '／小時　→　預估總額 ' + fmtMoney(total),
+      '',
+      '進行方式',
+      '1. 先約時間。',
+      '2. 語音或視訊進行。',
+      '3. 不用準備資料，帶著想聊的主題來就好。',
+      '',
+      '說明',
+      '- 價格以美元計價，實際金額依實際時數計。',
+      '- 時間確認後即成立。',
+      '',
+    ];
   } else {
     const hours = Math.max(0, Number($('q-hours').value) || 0);
     text = [
@@ -489,7 +548,7 @@ function statusPill(status) {
   return el('span', 'pill pill-' + status, (icons[status] || '○') + ' ' + t('st.' + status));
 }
 function serviceName(v) {
-  return v === 'demo' ? t('q.svc.demo') : v === 'consult' ? t('q.svc.consult') : t('f.other');
+  return v === 'demo' ? t('q.svc.demo') : v === 'consult' ? t('q.svc.consult') : v === 'free' ? t('q.svc.free') : t('f.other');
 }
 
 function populateMonthFilter() {
@@ -553,7 +612,7 @@ function renderTiles() {
     } else if (r.status === 'quoted' || r.status === 'active') {
       pending += amt;
     }
-    if (r.service === 'consult') hours += Number(r.hours) || 0;
+    if (r.service === 'consult' || r.service === 'free') hours += Number(r.hours) || 0;
   });
   $('tile-paid').textContent = fmtCompact(paid);
   $('tile-pending').textContent = fmtCompact(pending);
@@ -722,8 +781,9 @@ function deleteRecord(id) {
 function autoAmount() {
   const svc = $('f-service').value;
   const hours = Number($('f-hours').value) || 0;
-  if (svc === 'consult' && hours > 0) {
-    $('f-amount').value = Math.round(hours * (Number(config.hourlyRate) || 0));
+  if ((svc === 'consult' || svc === 'free') && hours > 0) {
+    const rate = svc === 'free' ? config.freeRate : config.hourlyRate;
+    $('f-amount').value = Math.round(hours * (Number(rate) || 0));
   }
 }
 function submitRecord(evt) {
@@ -759,11 +819,11 @@ function renderLog() {
 
 /* ================= data backup ================= */
 function exportData() {
-  const blob = new Blob([JSON.stringify({ app: 'muse-desk', exportedAt: new Date().toISOString(), config, records }, null, 2)],
+  const blob = new Blob([JSON.stringify({ app: 'dar-desk', exportedAt: new Date().toISOString(), config, records }, null, 2)],
     { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'muse-desk-backup-' + todayISO().replaceAll('-', '') + '.json';
+  a.download = 'dar-desk-backup-' + todayISO().replaceAll('-', '') + '.json';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 3000);
 }
@@ -798,6 +858,7 @@ function clearData() {
 function renderSettings() {
   $('s-demo-base').value = config.demoBase;
   $('s-rate').value = config.hourlyRate;
+  $('s-free-rate').value = config.freeRate;
   $('s-currency').value = config.currency;
   $('s-github').value = config.github || '';
   $('s-linkedin').value = config.linkedin || '';
@@ -833,6 +894,7 @@ function persistConfig() {
 function saveSettings() {
   config.demoBase = Number($('s-demo-base').value) || 0;
   config.hourlyRate = Number($('s-rate').value) || 0;
+  config.freeRate = Number($('s-free-rate').value) || 0;
   config.currency = ($('s-currency').value.trim() || 'US$').slice(0, 6);
   config.github = $('s-github').value.trim();
   config.linkedin = $('s-linkedin').value.trim();
@@ -880,9 +942,9 @@ function init() {
 
   // quote
   function setQuoteService(svc) {
-    quoteService = svc === 'consult' ? 'consult' : 'demo';
-    if (quoteService === 'demo' && selectedAddons.size === 0) quoteOutlang = $('q-outlang').value = 'en';
-    if (quoteService === 'consult') { $('q-outlang').value = 'zh'; quoteOutlang = 'zh'; }
+    quoteService = svc === 'consult' || svc === 'free' ? svc : 'demo';
+    quoteOutlang = quoteService === 'demo' ? 'en' : 'zh';
+    $('q-outlang').value = quoteOutlang;
     renderQuote();
   }
   document.querySelectorAll('[data-qsvc]').forEach((b) => b.addEventListener('click', () => setQuoteService(b.dataset.qsvc)));
