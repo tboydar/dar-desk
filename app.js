@@ -243,7 +243,8 @@ function switchTab(name) {
 
 /* ================= home ================= */
 function renderHome() {
-  $('home-demo-price').textContent = t('q.svc.demo') + ' · ' + fmtMoney(config.demoBase) + '+';
+  const base = fmtMoney(config.demoBase);
+  $('home-demo-price').textContent = lang === 'zh' ? base + ' 起' : 'from ' + base;
   $('home-rate').textContent = fmtMoney(config.hourlyRate) + ' / ' + t('q.unit');
   const gh = $('hero-link-github');
   if (config.github) gh.href = config.github;
