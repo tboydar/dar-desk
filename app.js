@@ -129,6 +129,7 @@ const I18N = {
     'mascot.g3': '點我一下，會有好事發生 ✨', 'mascot.g4': '想要 demo？交給我吧！',
     'mascot.p1': '嘻嘻，好癢～', 'mascot.p2': '最喜歡你了！', 'mascot.p3': '（開心地晃了晃）',
     'mascot.pet': '摸摸 Pip',
+    'mascot.e.lantern': '放個天燈，許個 demo 願望 ✨', 'mascot.e.101': '從 101 頂樓看出去，點子都很遠大', 'mascot.e.jiufen': '九份的燈籠亮了，來聊技術吧',
   },
   en: {
     'language': 'Language', 'theme': 'Theme', 'theme.auto': 'System', 'theme.light': 'Light', 'theme.dark': 'Dark',
@@ -255,6 +256,7 @@ const I18N = {
     'mascot.g3': 'Pet me — good things happen ✨', 'mascot.g4': 'Want a demo? Leave it to me!',
     'mascot.p1': 'Hehe, that tickles!', 'mascot.p2': 'I like you too!', 'mascot.p3': '*happy wiggle*',
     'mascot.pet': 'Pet Pip',
+    'mascot.e.lantern': 'Light a sky lantern, wish for a demo ✨', 'mascot.e.101': 'From Taipei 101, every idea looks ambitious', 'mascot.e.jiufen': "The Jiufen lanterns are lit — let's talk tech",
   },
   'zh-Hans': {
     'language': '语言', 'theme': '主题', 'theme.auto': '自动', 'theme.light': '浅色', 'theme.dark': '深色',
@@ -381,6 +383,7 @@ const I18N = {
     'mascot.g3': '点我一下，会有好事发生 ✨', 'mascot.g4': '想要 demo？交给我吧！',
     'mascot.p1': '嘻嘻，好痒～', 'mascot.p2': '最喜欢你了！', 'mascot.p3': '（开心地晃了晃）',
     'mascot.pet': '摸摸 Pip',
+    'mascot.e.lantern': '放个天灯，许个 demo 愿望 ✨', 'mascot.e.101': '从 101 顶楼看出去，点子都很远大', 'mascot.e.jiufen': '九份的灯笼亮了，来聊技术吧',
   },
   ja: {
     'language': '言語', 'theme': 'テーマ', 'theme.auto': '自動', 'theme.light': 'ライト', 'theme.dark': 'ダーク',
@@ -507,6 +510,7 @@ const I18N = {
     'mascot.g3': 'なでなでしてくれる？✨', 'mascot.g4': 'demo なら、まかせて！',
     'mascot.p1': 'くすぐったいよ〜', 'mascot.p2': 'だいすき！', 'mascot.p3': '（うれしそうに揺れる）',
     'mascot.pet': 'Pip をなでる',
+    'mascot.e.lantern': '天灯に demo の願いを ✨', 'mascot.e.101': '101 から見ると、アイデアも大きく見える', 'mascot.e.jiufen': '九份の灯りがともったら、技術の話をしよう',
   },
 };
 
