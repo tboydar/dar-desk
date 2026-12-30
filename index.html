@@ -19,11 +19,17 @@
     <nav class="tabs" aria-label="main">
       <button class="tab is-active" data-tab="home" data-i18n="nav.home"></button>
       <button class="tab" data-tab="quote" data-i18n="nav.quote"></button>
+      <button class="tab" data-tab="demo" data-i18n="demo.nav"></button>
       <button class="tab" data-tab="log" data-i18n="nav.log"></button>
       <button class="tab" data-tab="settings" data-i18n="nav.settings"></button>
     </nav>
     <div class="topbar-controls">
-      <button id="btn-lang" class="chip" title="Language">EN</button>
+      <select id="lang-select" class="chip lang-select" aria-label="Language">
+        <option value="zh">繁中</option>
+        <option value="zh-Hans">简中</option>
+        <option value="en">EN</option>
+        <option value="ja">日本語</option>
+      </select>
       <button id="btn-theme" class="chip" title="Theme" aria-label="Theme">◐</button>
     </div>
   </div>
@@ -102,6 +108,12 @@
       </ul>
     </div>
 
+    <div class="card demo-cross">
+      <h2 class="card-title" data-i18n="demo.crossTitle"></h2>
+      <p class="svc-desc" style="min-height:0" data-i18n="demo.crossText"></p>
+      <button class="btn btn-soft" data-nav="demo" data-i18n="demo.crossBtn"></button>
+    </div>
+
   </section>
 
   <!-- ============ QUOTE ============ -->
@@ -148,6 +160,8 @@
         <select id="q-outlang" class="input">
           <option value="en">English</option>
           <option value="zh">繁體中文</option>
+          <option value="zh-Hans">简体中文</option>
+          <option value="ja">日本語</option>
         </select>
 
         <button id="q-generate" class="btn btn-primary btn-block" data-i18n="q.generate"></button>
@@ -161,6 +175,95 @@
           </div>
         </div>
         <p class="fine" data-i18n="q.note"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEMO / POC ============ -->
+  <section class="panel" id="panel-demo">
+    <h1 class="panel-title" data-i18n="demo.title"></h1>
+    <p class="panel-sub" data-i18n="demo.sub"></p>
+
+    <div class="card">
+      <h2 class="card-title" data-i18n="ex.title"></h2>
+      <div class="grid-3 ex-row">
+        <div class="ex-card">
+          <h3 data-i18n="ex.1.name"></h3>
+          <p data-i18n="ex.1.desc"></p>
+          <button class="btn btn-soft" data-nav="quote" data-i18n="ex.open"></button>
+        </div>
+        <div class="ex-card">
+          <h3 data-i18n="ex.2.name"></h3>
+          <p data-i18n="ex.2.desc"></p>
+          <span class="ex-here">↓</span>
+        </div>
+        <div class="ex-card">
+          <h3 data-i18n="ex.3.name"></h3>
+          <p data-i18n="ex.3.desc"></p>
+          <span class="ex-here">↓</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-grid">
+      <div class="card">
+        <h2 class="card-title" data-i18n="demo.editorTitle"></h2>
+        <label class="fld"><span data-i18n="demo.flowTitle"></span><input type="text" id="flow-title" class="input" maxlength="60"></label>
+        <div id="flow-nodes" class="flow-nodes"></div>
+        <div class="flow-actions">
+          <button id="flow-add" class="btn btn-soft" data-i18n="demo.add"></button>
+          <button id="flow-sample" class="btn btn-ghost" data-i18n="demo.sample"></button>
+          <button id="flow-clear" class="btn btn-danger" data-i18n="demo.clear"></button>
+        </div>
+        <div id="flow-warnings" class="flow-warnings"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title" data-i18n="demo.outputTitle"></h2>
+        <div class="fmt-tabs" id="flow-fmt" role="radiogroup">
+          <button class="fmt-btn is-active" data-fmt="mermaid" data-i18n="fmt.mermaid"></button>
+          <button class="fmt-btn" data-fmt="json">JSON</button>
+          <button class="fmt-btn" data-fmt="xml" data-i18n="fmt.xml"></button>
+          <button class="fmt-btn" data-fmt="csv">CSV</button>
+          <button class="fmt-btn" data-fmt="md" data-i18n="fmt.md"></button>
+        </div>
+        <div id="flow-out-area">
+          <div id="flow-render" class="flow-render"></div>
+          <textarea id="flow-out" class="input flow-out" rows="14" readonly spellcheck="false"></textarea>
+        </div>
+        <div class="output-actions">
+          <button id="flow-copy" class="btn btn-soft" data-i18n="q.copy"></button>
+          <button id="flow-dl" class="btn btn-soft" data-i18n="q.downloadFile"></button>
+          <button id="flow-import" class="btn btn-ghost" data-i18n="data.import"></button>
+          <input type="file" id="flow-file" accept=".json,application/json" hidden>
+        </div>
+        <p class="fine" data-i18n="demo.note"></p>
+      </div>
+    </div>
+
+    <div class="card pomo-card">
+      <h2 class="card-title" data-i18n="pomo.title"></h2>
+      <p class="fine" style="margin:0 0 14px" data-i18n="pomo.sub"></p>
+      <div class="pomo-row">
+        <div class="pomo-face">
+          <span id="pomo-mode" class="pill pill-active">—</span>
+          <span id="pomo-time" class="pomo-time">25:00</span>
+        </div>
+        <div class="pomo-ctrls">
+          <div class="pomo-btns">
+            <button id="pomo-start" class="btn btn-primary"></button>
+            <button id="pomo-reset" class="btn btn-ghost"></button>
+          </div>
+          <label class="fld-inline"><span data-i18n="pomo.workMin"></span>
+            <input type="number" id="pomo-work-min" class="input input-sm" min="1" max="180" step="1">
+          </label>
+          <label class="fld-inline"><span data-i18n="pomo.breakMin"></span>
+            <input type="number" id="pomo-break-min" class="input input-sm" min="1" max="60" step="1">
+          </label>
+          <label class="fld-inline"><span data-i18n="pomo.sessions"></span>
+            <span id="pomo-sessions" class="pomo-sessions">0</span>
+          </label>
+        </div>
       </div>
     </div>
   </section>
