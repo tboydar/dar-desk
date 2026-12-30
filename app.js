@@ -607,13 +607,8 @@ function normalizeRecords(rows) {
 // profile URL under `linkedin` (now the services-page key). Normalize both.
 function applyLinkedInLegacyDefaults(raw) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw) || raw.linkedinProfile !== undefined) return;
-  if (raw.linkedin) {
-    raw.linkedinProfile = raw.linkedin;
-    raw.linkedin = DEFAULT_CONFIG.linkedin;
-  } else {
-    raw.linkedin = DEFAULT_CONFIG.linkedin;
-    raw.linkedinProfile = DEFAULT_CONFIG.linkedinProfile;
-  }
+  raw.linkedinProfile = raw.linkedin || DEFAULT_CONFIG.linkedinProfile;
+  raw.linkedin = DEFAULT_CONFIG.linkedin;
 }
 (function migrateLinkedInDefaults() {
   try {
