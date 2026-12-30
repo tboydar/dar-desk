@@ -25,8 +25,8 @@ const I18N = {
     'svc.a.desc': '以英文非同步文字溝通。先確認範圍與報價，再交付 demo／PoC；不含部署與維運。',
     'svc.b.name': '中文技術對話', 'svc.b.cta': '試算這個服務',
     'svc.b.desc': '語音或視訊，用中文聊 AI、軟體架構、領導管理、職涯。',
-    'svc.c.name': '自由聊', 'svc.c.cta': '試算這個服務',
-    'svc.c.desc': '開放式對話，任何主題都歡迎——語音或視訊。',
+    'svc.c.name': '中文自由聊', 'svc.c.cta': '試算這個服務',
+    'svc.c.desc': '以中文開放式對話，任何主題都歡迎——語音或視訊。',
     'bound.title': '服務邊界',
     'bound.1': '先確認範圍與報價，才開始動工',
     'bound.2': 'Demo 服務為文字溝通，不含語音通話',
@@ -35,7 +35,7 @@ const I18N = {
     'q.title': '報價試算',
     'q.sub': '選服務、勾範圍，立刻算出金額並產生提案文字，複製後即可送出。',
     'q.service': '服務類型',
-    'q.svc.demo': '英文 Demo 衝刺', 'q.svc.consult': '中文技術對話', 'q.svc.free': '自由聊',
+    'q.svc.demo': '英文 Demo 衝刺', 'q.svc.consult': '中文技術對話', 'q.svc.free': '中文自由聊',
     'q.scope': '範圍項目',
     'q.base.name': '基礎：小而可跑的 demo（含一個核心流程）',
     'q.base.tag': '已含',
@@ -68,13 +68,14 @@ const I18N = {
     'data.export': '匯出 JSON', 'data.import': '匯入 JSON', 'data.clear': '清除全部紀錄',
     's.title': '設定',
     's.prices': '價格',
-    's.demoBase': 'Demo 基本價（US$）', 's.rate': '中文對話每小時（US$）', 's.freeRate': '自由聊每小時（US$）', 's.currency': '幣別標示',
+    's.demoBase': 'Demo 基本價（US$）', 's.rate': '中文對話每小時（US$）', 's.freeRate': '中文自由聊每小時（US$）', 's.currency': '幣別標示',
     's.addons': 'Demo 加購項目範本',
     's.addonsHint': '這些項目會出現在報價器的勾選清單，價格與名稱都可以改。',
     's.addon.zh': '中文名稱', 's.addon.en': '英文名稱', 's.addon.price': '價格 US$',
     's.addon.add': '新增項目',
     's.contact': '聯絡連結',
-    's.github': 'GitHub 連結', 's.linkedin': 'LinkedIn 連結',
+    's.github': 'GitHub 連結', 's.linkedin': 'LinkedIn 服務頁', 's.linkedinProfile': 'LinkedIn 個人檔案',
+    'c.services': 'LinkedIn 服務頁',
     's.contactHint': '設定後會顯示在首頁，並附在產生的提案文字末尾。',
     's.save': '儲存設定', 's.saved': '已儲存 ✓',
     'footer.privacy': '所有資料只存在你的瀏覽器，沒有伺服器、沒有追蹤。',
@@ -146,8 +147,8 @@ const I18N = {
     'svc.a.desc': 'Async written English. Scope and quote confirmed first, then a demo/PoC — no deployment or maintenance.',
     'svc.b.name': 'Chinese tech conversation', 'svc.b.cta': 'Estimate this service',
     'svc.b.desc': 'Voice or video, in Chinese — AI, architecture, leadership, career.',
-    'svc.c.name': 'Free talk', 'svc.c.cta': 'Estimate this service',
-    'svc.c.desc': 'Open conversation, any topic — voice or video.',
+    'svc.c.name': 'Chinese free talk', 'svc.c.cta': 'Estimate this service',
+    'svc.c.desc': 'Open conversation in Chinese — any topic, voice or video.',
     'bound.title': 'Scope & boundaries',
     'bound.1': 'Work starts only after scope and quote are confirmed',
     'bound.2': 'Demo service is text-only — no calls',
@@ -156,7 +157,7 @@ const I18N = {
     'q.title': 'Quote estimator',
     'q.sub': 'Pick a service, check the scope items, get a price and ready-to-send proposal text.',
     'q.service': 'Service type',
-    'q.svc.demo': 'English demo sprint', 'q.svc.consult': 'Chinese tech conversation', 'q.svc.free': 'Free talk',
+    'q.svc.demo': 'English demo sprint', 'q.svc.consult': 'Chinese tech conversation', 'q.svc.free': 'Chinese free talk',
     'q.scope': 'Scope items',
     'q.base.name': 'Base: one small, runnable demo (core flow)',
     'q.base.tag': 'included',
@@ -189,13 +190,14 @@ const I18N = {
     'data.export': 'Export JSON', 'data.import': 'Import JSON', 'data.clear': 'Erase all records',
     's.title': 'Settings',
     's.prices': 'Pricing',
-    's.demoBase': 'Demo base price (US$)', 's.rate': 'Chinese call hourly rate (US$)', 's.freeRate': 'Free talk hourly rate (US$)', 's.currency': 'Currency label',
+    's.demoBase': 'Demo base price (US$)', 's.rate': 'Chinese call hourly rate (US$)', 's.freeRate': 'Chinese free talk hourly rate (US$)', 's.currency': 'Currency label',
     's.addons': 'Demo add-on templates',
     's.addonsHint': 'These items appear in the quote checklist; names and prices are editable.',
     's.addon.zh': 'Name (zh)', 's.addon.en': 'Name (en)', 's.addon.price': 'Price US$',
     's.addon.add': 'Add item',
     's.contact': 'Contact links',
-    's.github': 'GitHub URL', 's.linkedin': 'LinkedIn URL',
+    's.github': 'GitHub URL', 's.linkedin': 'LinkedIn services page', 's.linkedinProfile': 'LinkedIn profile',
+    'c.services': 'Services on LinkedIn',
     's.contactHint': 'Once set, these show on the home panel and at the end of generated proposals.',
     's.save': 'Save settings', 's.saved': 'Saved ✓',
     'footer.privacy': 'Everything stays in your browser — no server, no tracking.',
@@ -267,8 +269,8 @@ const I18N = {
     'svc.a.desc': '以英文异步文字沟通。先确认范围与报价，再交付 demo／PoC；不含部署与维运。',
     'svc.b.name': '中文技术对话', 'svc.b.cta': '试算这个服务',
     'svc.b.desc': '语音或视频，用中文聊 AI、软件架构、领导管理、职业发展。',
-    'svc.c.name': '自由聊', 'svc.c.cta': '试算这个服务',
-    'svc.c.desc': '开放式对话，任何主题都欢迎——语音或视频。',
+    'svc.c.name': '中文自由聊', 'svc.c.cta': '试算这个服务',
+    'svc.c.desc': '以中文开放式对话，任何主题都欢迎——语音或视频。',
     'bound.title': '服务边界',
     'bound.1': '先确认范围与报价，才开始动工',
     'bound.2': 'Demo 服务为文字沟通，不含语音通话',
@@ -277,7 +279,7 @@ const I18N = {
     'q.title': '报价试算',
     'q.sub': '选服务、勾范围，立刻算出金额并产生提案文字，复制后即可送出。',
     'q.service': '服务类型',
-    'q.svc.demo': '英文 Demo 冲刺', 'q.svc.consult': '中文技术对话', 'q.svc.free': '自由聊',
+    'q.svc.demo': '英文 Demo 冲刺', 'q.svc.consult': '中文技术对话', 'q.svc.free': '中文自由聊',
     'q.scope': '范围项目',
     'q.base.name': '基础：小而可跑的 demo（含一个核心流程）',
     'q.base.tag': '已含',
@@ -310,13 +312,14 @@ const I18N = {
     'data.export': '导出 JSON', 'data.import': '导入 JSON', 'data.clear': '清除全部记录',
     's.title': '设置',
     's.prices': '价格',
-    's.demoBase': 'Demo 基本价（US$）', 's.rate': '中文对话每小时（US$）', 's.freeRate': '自由聊每小时（US$）', 's.currency': '币别标示',
+    's.demoBase': 'Demo 基本价（US$）', 's.rate': '中文对话每小时（US$）', 's.freeRate': '中文自由聊每小时（US$）', 's.currency': '币别标示',
     's.addons': 'Demo 加购项目模板',
     's.addonsHint': '这些项目会出现在报价器的勾选清单，价格与名称都可以改。',
     's.addon.zh': '中文名称', 's.addon.en': '英文名称', 's.addon.price': '价格 US$',
     's.addon.add': '新增项目',
     's.contact': '联络链接',
-    's.github': 'GitHub 链接', 's.linkedin': 'LinkedIn 链接',
+    's.github': 'GitHub 链接', 's.linkedin': 'LinkedIn 服务页', 's.linkedinProfile': 'LinkedIn 个人档案',
+    'c.services': 'LinkedIn 服务页',
     's.contactHint': '设定后会显示在首页，并附在产生的提案文字末尾。',
     's.save': '保存设置', 's.saved': '已保存 ✓',
     'footer.privacy': '所有数据只存在你的浏览器，没有服务器、没有追踪。',
@@ -388,8 +391,8 @@ const I18N = {
     'svc.a.desc': '英語の非同期テキストでやり取り。範囲と見積りの確認後に、動く demo／PoC を納品します。デプロイと保守は含みません。',
     'svc.b.name': '中国語テック対話', 'svc.b.cta': 'このサービスを見積もる',
     'svc.b.desc': '音声またはビデオで、AI・アーキテクチャ・マネジメント・キャリアについて中国語で語ります。',
-    'svc.c.name': 'フリートーク', 'svc.c.cta': 'このサービスを見積もる',
-    'svc.c.desc': '話題は自由。音声またはビデオでのオープンな対話です。',
+    'svc.c.name': '中国語フリートーク', 'svc.c.cta': 'このサービスを見積もる',
+    'svc.c.desc': '中国語でのオープンな対話。話題は自由、音声またはビデオで。',
     'bound.title': 'サービスの境界',
     'bound.1': '範囲と見積りの確認後に作業を開始します',
     'bound.2': 'Demoサービスはテキストのみ（通話なし）',
@@ -398,7 +401,7 @@ const I18N = {
     'q.title': '見積もり試算',
     'q.sub': 'サービスを選び、範囲にチェックすると金額と提案文がすぐ出ます。コピーしてそのまま送れます。',
     'q.service': 'サービス種別',
-    'q.svc.demo': '英語デモスプリント', 'q.svc.consult': '中国語テック対話', 'q.svc.free': 'フリートーク',
+    'q.svc.demo': '英語デモスプリント', 'q.svc.consult': '中国語テック対話', 'q.svc.free': '中国語フリートーク',
     'q.scope': '範囲項目',
     'q.base.name': 'ベース：動く小さな demo（コアフロー1つ）',
     'q.base.tag': '込み',
@@ -431,13 +434,14 @@ const I18N = {
     'data.export': 'JSONをエクスポート', 'data.import': 'JSONをインポート', 'data.clear': '全記録を削除',
     's.title': '設定',
     's.prices': '価格',
-    's.demoBase': 'Demo基本価格（US$）', 's.rate': '中国語対話 時間あたり（US$）', 's.freeRate': 'フリートーク 時間あたり（US$）', 's.currency': '通貨表記',
+    's.demoBase': 'Demo基本価格（US$）', 's.rate': '中国語対話 時間あたり（US$）', 's.freeRate': '中国語フリートーク 時間あたり（US$）', 's.currency': '通貨表記',
     's.addons': 'Demoアドオン項目テンプレート',
     's.addonsHint': 'これらの項目は見積もりのチェックリストに表示されます。名前と価格は編集できます。',
     's.addon.zh': '名前（中文）', 's.addon.en': '名前（英語）', 's.addon.price': '価格 US$',
     's.addon.add': '項目を追加',
     's.contact': '連絡先リンク',
-    's.github': 'GitHub URL', 's.linkedin': 'LinkedIn URL',
+    's.github': 'GitHub URL', 's.linkedin': 'LinkedIn サービスページ', 's.linkedinProfile': 'LinkedIn プロフィール',
+    'c.services': 'LinkedIn サービスページ',
     's.contactHint': '設定するとホームに表示され、生成した提案文の末尾にも付きます。',
     's.save': '設定を保存', 's.saved': '保存しました ✓',
     'footer.privacy': 'すべてのデータはブラウザ内に保存されます。サーバーなし、トラッキングなし。',
@@ -497,7 +501,8 @@ const DEFAULT_CONFIG = {
   freeRate: 168,
   currency: 'US$',
   github: 'https://github.com/tboydar',
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/services/page/85438734978301a98b/',
+  linkedinProfile: 'https://www.linkedin.com/in/ifangdar/',
   addons: [
     { zh: '額外頁面／流程（每個）', en: 'Extra page or flow (each)', price: 9 },
     { zh: '串接既有 API（每個）', en: 'Existing API integration (each)', price: 15 },
@@ -560,6 +565,7 @@ function normalizeConfig(value) {
   c.currency = typeof c.currency === 'string' && c.currency.trim() ? c.currency.trim() : DEFAULT_CONFIG.currency;
   c.github = contactURL(c.github);
   c.linkedin = contactURL(c.linkedin);
+  c.linkedinProfile = contactURL(c.linkedinProfile);
   const addons = Array.isArray(c.addons) ? c.addons : DEFAULT_CONFIG.addons;
   c.addons = addons.filter((a) => a && typeof a === 'object' && !Array.isArray(a)).map((a) => ({
     zh: typeof a.zh === 'string' ? a.zh : '',
@@ -596,6 +602,28 @@ function normalizeRecords(rows) {
   return result;
 }
 
+// one-time: configs saved before the split LinkedIn fields existed either had
+// linkedin: '' (would override the new service-page default) or held the user's
+// profile URL under `linkedin` (now the services-page key). Normalize both.
+function applyLinkedInLegacyDefaults(raw) {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw) || raw.linkedinProfile !== undefined) return;
+  if (raw.linkedin) {
+    raw.linkedinProfile = raw.linkedin;
+    raw.linkedin = DEFAULT_CONFIG.linkedin;
+  } else {
+    raw.linkedin = DEFAULT_CONFIG.linkedin;
+    raw.linkedinProfile = DEFAULT_CONFIG.linkedinProfile;
+  }
+}
+(function migrateLinkedInDefaults() {
+  try {
+    const raw = loadJSON(K.config, null);
+    if (raw && typeof raw === 'object' && !Array.isArray(raw) && raw.linkedinProfile === undefined) {
+      applyLinkedInLegacyDefaults(raw);
+      saveJSON(K.config, raw);
+    }
+  } catch (e) { /* ignore */ }
+})();
 let config = normalizeConfig(loadJSON(K.config, {}));
 let records = normalizeRecords(loadJSON(K.records, []));
 const LANGS = ['zh', 'zh-Hans', 'en', 'ja'];
@@ -700,11 +728,23 @@ function renderHome() {
   $('home-demo-price').textContent = t('svc.from').replace('{price}', () => base);
   $('home-rate').textContent = fmtMoney(config.hourlyRate) + ' / ' + t('q.unit');
   $('home-free-rate').textContent = fmtMoney(config.freeRate) + ' / ' + t('q.unit');
-  for (const key of ['github', 'linkedin']) {
-    const link = $('hero-link-' + key);
-    link.classList.toggle('is-hidden', !config[key]);
-    if (config[key]) link.href = config[key];
+  const heroMap = [['github', 'github'], ['linkedin', 'linkedinProfile']];
+  for (const [linkKey, confKey] of heroMap) {
+    const link = $('hero-link-' + linkKey);
+    link.classList.toggle('is-hidden', !config[confKey]);
+    if (config[confKey]) link.href = config[confKey];
     else link.removeAttribute('href');
+  }
+  const footerMap = [['footer-linkedin-wrap', 'linkedinProfile', 'footer-linkedin'], ['footer-services-wrap', 'linkedin', 'footer-services']];
+  for (const [wrapId, confKey, linkId] of footerMap) {
+    const wrap = $(wrapId);
+    const a = $(linkId);
+    if (!wrap) continue;
+    wrap.classList.toggle('is-hidden', !config[confKey]);
+    if (a) {
+      if (config[confKey]) a.href = config[confKey];
+      else a.removeAttribute('href');
+    }
   }
 }
 
@@ -826,7 +866,11 @@ function contactLine(l) {
   const zhLike = l.indexOf('zh') === 0 || l === 'ja';
   const parts = [];
   if (config.github) parts.push((zhLike ? 'GitHub：' : 'GitHub: ') + config.github);
-  if (config.linkedin) parts.push((zhLike ? 'LinkedIn：' : 'LinkedIn: ') + config.linkedin);
+  if (config.linkedinProfile) parts.push((zhLike ? 'LinkedIn：' : 'LinkedIn: ') + config.linkedinProfile);
+  if (config.linkedin) {
+    const cLabel = (I18N[l] && I18N[l]['c.services']) || t('c.services');
+    parts.push(cLabel + (zhLike ? '：' : ': ') + config.linkedin);
+  }
   return parts.join('\n');
 }
 function topicsText() {
@@ -903,7 +947,7 @@ function generateProposal() {
     ];
   } else if (quoteService === 'free' && l === 'en') {
     text = [
-      'Hi! Here is the plan for our free-talk session.',
+      'Hi! Here is the plan for our Chinese free-talk session.',
       '',
       'Format: voice or video call, online — any topic you like',
       'Planned time: ' + hours + ' ' + tl('q.unit'),
@@ -921,7 +965,7 @@ function generateProposal() {
     ];
   } else if (quoteService === 'free' && l === 'zh') {
     text = [
-      '你好！以下是我們自由聊的安排與報價：',
+      '你好！以下是我們中文自由聊的安排與報價：',
       '',
       '主題：開放式對話，任何主題都歡迎',
       '方式：語音或視訊，線上進行',
@@ -1016,7 +1060,7 @@ function generateProposal() {
     ];
   } else if (quoteService === 'free' && l === 'zh-Hans') {
     text = [
-      '你好！以下是我们自由聊的安排与报价：',
+      '你好！以下是我们中文自由聊的安排与报价：',
       '',
       '主题：开放式对话，任何主题都欢迎',
       '方式：语音或视频，线上进行',
@@ -1035,7 +1079,7 @@ function generateProposal() {
     ];
   } else if (quoteService === 'free' && l === 'ja') {
     text = [
-      'こんにちは！フリートークの進め方と料金のご案内です。',
+      'こんにちは！中国語フリートークの進め方と料金のご案内です。',
       '',
       'トピック：オープンな対話（何でもOK）',
       '形式：音声またはビデオ（オンライン）',
@@ -1445,6 +1489,7 @@ function importData(file) {
     resetForm();
     saveJSON(K.records, records);
     if (data.config) {
+      applyLinkedInLegacyDefaults(data.config);
       config = normalizeConfig(data.config);
       selectedAddons.clear();
       invalidateProposal();
@@ -1480,6 +1525,7 @@ function renderSettings() {
   $('s-currency').value = config.currency;
   $('s-github').value = config.github || '';
   $('s-linkedin').value = config.linkedin || '';
+  $('s-linkedin-profile').value = config.linkedinProfile || '';
 }
 
 function renderAddonEditor() {
@@ -1538,6 +1584,7 @@ function saveSettings() {
   config.currency = ($('s-currency').value.trim() || 'US$').slice(0, 6);
   config.github = contactURL($('s-github').value);
   config.linkedin = contactURL($('s-linkedin').value);
+  config.linkedinProfile = contactURL($('s-linkedin-profile').value);
   const saved = persistConfig();
   renderSettings();
   if (!editingId) autoAmount();
