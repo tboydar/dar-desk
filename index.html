@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="auto">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muse Desk — AI 諮詢服務工作台</title>
+<meta name="description" content="報價試算、提案產生器、工作紀錄與收入統計。純前端工具，資料只留在你的瀏覽器。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#home" data-nav="home">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span class="brand-text">Muse Desk<span class="brand-sub" data-i18n="brand.tag"></span></span>
+    </a>
+    <nav class="tabs" aria-label="main">
+      <button class="tab is-active" data-tab="home" data-i18n="nav.home"></button>
+      <button class="tab" data-tab="quote" data-i18n="nav.quote"></button>
+      <button class="tab" data-tab="log" data-i18n="nav.log"></button>
+      <button class="tab" data-tab="settings" data-i18n="nav.settings"></button>
+    </nav>
+    <div class="topbar-controls">
+      <button id="btn-lang" class="chip" title="Language">EN</button>
+      <button id="btn-theme" class="chip" title="Theme" aria-label="Theme">◐</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ HOME ============ -->
+  <section class="panel is-active" id="panel-home">
+
+    <div class="hero card">
+      <span class="badge"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="hero.badge"></span></span>
+      <h1 data-i18n="hero.title"></h1>
+      <p class="hero-sub" data-i18n="hero.sub"></p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" data-nav="quote" data-i18n="hero.cta.quote"></button>
+        <a id="hero-link-github" class="btn btn-ghost" href="https://github.com/tboydar" target="_blank" rel="noopener" data-i18n="hero.cta.contact"></a>
+        <a id="hero-link-linkedin" class="btn btn-ghost is-hidden" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title" data-i18n="cred.title"></h2>
+      <ul class="cred-list">
+        <li data-i18n="cred.1"></li>
+        <li data-i18n="cred.2"></li>
+        <li data-i18n="cred.3"></li>
+        <li data-i18n="cred.4"></li>
+        <li data-i18n="cred.5"></li>
+      </ul>
+    </div>
+
+    <div class="grid-2">
+      <div class="card svc-card">
+        <div class="svc-head">
+          <span class="svc-ico" aria-hidden="true">⌨️</span>
+          <div>
+            <h3 data-i18n="svc.a.name"></h3>
+            <p class="svc-price" id="home-demo-price"></p>
+          </div>
+        </div>
+        <p class="svc-desc" data-i18n="svc.a.desc"></p>
+        <button class="btn btn-soft" data-nav="quote" data-svc="demo" data-i18n="svc.a.cta"></button>
+      </div>
+      <div class="card svc-card">
+        <div class="svc-head">
+          <span class="svc-ico" aria-hidden="true">🎧</span>
+          <div>
+            <h3 data-i18n="svc.b.name"></h3>
+            <p class="svc-price" id="home-rate"></p>
+          </div>
+        </div>
+        <p class="svc-desc" data-i18n="svc.b.desc"></p>
+        <button class="btn btn-soft" data-nav="quote" data-svc="consult" data-i18n="svc.b.cta"></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title" data-i18n="bound.title"></h2>
+      <ul class="bound-list">
+        <li data-i18n="bound.1"></li>
+        <li data-i18n="bound.2"></li>
+        <li data-i18n="bound.3"></li>
+        <li data-i18n="bound.4"></li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- ============ QUOTE ============ -->
+  <section class="panel" id="panel-quote">
+    <h1 class="panel-title" data-i18n="q.title"></h1>
+    <p class="panel-sub" data-i18n="q.sub"></p>
+
+    <div class="grid-quote">
+      <div class="card">
+        <label class="field-label" for="q-service" data-i18n="q.service"></label>
+        <div class="seg" id="q-service" role="radiogroup">
+          <button class="seg-btn is-active" data-qsvc="demo" data-i18n="q.svc.demo"></button>
+          <button class="seg-btn" data-qsvc="consult" data-i18n="q.svc.consult"></button>
+        </div>
+
+        <div id="q-demo-block">
+          <p class="field-label" data-i18n="q.scope"></p>
+          <div id="q-addons" class="addon-list"></div>
+        </div>
+
+        <div id="q-consult-block" class="is-hidden">
+          <label class="field-label" for="q-hours" data-i18n="q.hours"></label>
+          <div class="hours-row">
+            <input type="number" id="q-hours" min="0.5" step="0.5" value="1">
+            <span class="hours-unit" id="q-hours-unit"></span>
+          </div>
+          <p class="field-label" data-i18n="q.topics"></p>
+          <div class="topic-list" id="q-topics"></div>
+        </div>
+      </div>
+
+      <div class="card q-side">
+        <h2 class="card-title" data-i18n="q.summary"></h2>
+        <div id="q-summary-lines" class="summary-lines"></div>
+        <div class="summary-total">
+          <span data-i18n="q.total"></span>
+          <strong id="q-total"></strong>
+        </div>
+
+        <label class="field-label" for="q-outlang" data-i18n="q.outlang"></label>
+        <select id="q-outlang" class="input">
+          <option value="en">English</option>
+          <option value="zh">繁體中文</option>
+        </select>
+
+        <button id="q-generate" class="btn btn-primary btn-block" data-i18n="q.generate"></button>
+
+        <div id="q-output-wrap" class="is-hidden">
+          <label class="field-label" for="q-output" data-i18n="q.output"></label>
+          <textarea id="q-output" class="input" rows="14" spellcheck="false"></textarea>
+          <div class="output-actions">
+            <button id="q-copy" class="btn btn-soft" data-i18n="q.copy"></button>
+            <button id="q-download" class="btn btn-soft" data-i18n="q.download"></button>
+          </div>
+        </div>
+        <p class="fine" data-i18n="q.note"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOG ============ -->
+  <section class="panel" id="panel-log">
+    <h1 class="panel-title" data-i18n="l.title"></h1>
+    <p class="panel-sub" data-i18n="l.sub"></p>
+
+    <div class="tile-row" id="tile-row">
+      <div class="tile card"><span class="tile-label" data-i18n="t.paid"></span><span class="tile-value" id="tile-paid">–</span></div>
+      <div class="tile card"><span class="tile-label" data-i18n="t.pending"></span><span class="tile-value" id="tile-pending">–</span></div>
+      <div class="tile card"><span class="tile-label" data-i18n="t.month"></span><span class="tile-value" id="tile-month">–</span></div>
+      <div class="tile card"><span class="tile-label" data-i18n="t.hours"></span><span class="tile-value" id="tile-hours">–</span></div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title" data-i18n="chart.title"></h2>
+      <div class="chart-box" id="chart-box">
+        <svg id="chart" height="190" role="img" aria-label="monthly income"></svg>
+        <div id="chart-tip" class="chart-tip" hidden></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title" id="form-title" data-i18n="form.addTitle"></h2>
+      <form id="rec-form" class="rec-form" autocomplete="off">
+        <label class="fld"><span data-i18n="f.date"></span><input type="date" id="f-date" class="input" required></label>
+        <label class="fld"><span data-i18n="f.client"></span><input type="text" id="f-client" class="input" maxlength="40" placeholder="—"></label>
+        <label class="fld"><span data-i18n="f.service"></span>
+          <select id="f-service" class="input">
+            <option value="demo" data-i18n="q.svc.demo"></option>
+            <option value="consult" data-i18n="q.svc.consult"></option>
+            <option value="other" data-i18n="f.other"></option>
+          </select>
+        </label>
+        <label class="fld"><span data-i18n="f.hours"></span><input type="number" id="f-hours" class="input" min="0" step="0.5" placeholder="0"></label>
+        <label class="fld"><span data-i18n="f.amount"></span><input type="number" id="f-amount" class="input" min="0" step="1" required></label>
+        <label class="fld"><span data-i18n="f.status"></span>
+          <select id="f-status" class="input">
+            <option value="quoted" data-i18n="st.quoted"></option>
+            <option value="active" data-i18n="st.active"></option>
+            <option value="paid" data-i18n="st.paid"></option>
+          </select>
+        </label>
+        <label class="fld fld-wide"><span data-i18n="f.note"></span><input type="text" id="f-note" class="input" maxlength="120" placeholder="—"></label>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" id="f-submit" data-i18n="f.add"></button>
+          <button type="button" class="btn btn-ghost is-hidden" id="f-cancel" data-i18n="f.cancel"></button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <div class="filters">
+        <label class="fld-inline"><span data-i18n="fl.month"></span>
+          <select id="fl-month" class="input input-sm"></select>
+        </label>
+        <label class="fld-inline"><span data-i18n="fl.status"></span>
+          <select id="fl-status" class="input input-sm">
+            <option value="all" data-i18n="fl.all"></option>
+            <option value="quoted" data-i18n="st.quoted"></option>
+            <option value="active" data-i18n="st.active"></option>
+            <option value="paid" data-i18n="st.paid"></option>
+          </select>
+        </label>
+      </div>
+      <div class="table-scroll">
+        <table class="rec-table" id="rec-table">
+          <thead>
+            <tr>
+              <th data-i18n="th.date"></th>
+              <th data-i18n="th.client"></th>
+              <th data-i18n="th.service"></th>
+              <th class="num" data-i18n="th.hours"></th>
+              <th class="num" data-i18n="th.amount"></th>
+              <th data-i18n="th.status"></th>
+              <th data-i18n="th.note"></th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="rec-tbody"></tbody>
+        </table>
+        <p class="empty" id="rec-empty" data-i18n="l.empty"></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title" data-i18n="data.title"></h2>
+      <div class="data-actions">
+        <button id="data-export" class="btn btn-soft" data-i18n="data.export"></button>
+        <button id="data-import" class="btn btn-soft" data-i18n="data.import"></button>
+        <button id="data-clear" class="btn btn-danger" data-i18n="data.clear"></button>
+        <input type="file" id="data-file" accept="application/json,.json" hidden>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SETTINGS ============ -->
+  <section class="panel" id="panel-settings">
+    <h1 class="panel-title" data-i18n="s.title"></h1>
+
+    <div class="card">
+      <h2 class="card-title" data-i18n="s.prices"></h2>
+      <div class="set-grid">
+        <label class="fld"><span data-i18n="s.demoBase"></span><input type="number" id="s-demo-base" class="input" min="0" step="1"></label>
+        <label class="fld"><span data-i18n="s.rate"></span><input type="number" id="s-rate" class="input" min="0" step="1"></label>
+        <label class="fld"><span data-i18n="s.currency"></span><input type="text" id="s-currency" class="input" maxlength="6"></label>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title" data-i18n="s.addons"></h2>
+      <p class="fine" data-i18n="s.addonsHint"></p>
+      <div id="s-addons" class="addon-editor"></div>
+      <button id="s-addon-add" class="btn btn-soft" data-i18n="s.addon.add"></button>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title" data-i18n="s.contact"></h2>
+      <div class="set-grid">
+        <label class="fld"><span data-i18n="s.github"></span><input type="url" id="s-github" class="input" placeholder="https://github.com/tboydar"></label>
+        <label class="fld"><span data-i18n="s.linkedin"></span><input type="url" id="s-linkedin" class="input" placeholder="https://www.linkedin.com/..."></label>
+      </div>
+      <p class="fine" data-i18n="s.contactHint"></p>
+    </div>
+
+    <div class="card">
+      <button id="s-save" class="btn btn-primary" data-i18n="s.save"></button>
+      <span id="s-saved" class="saved-flash is-hidden" data-i18n="s.saved"></span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p data-i18n="footer.privacy"></p>
+  <p><a href="https://github.com/tboydar/muse-desk" target="_blank" rel="noopener" data-i18n="footer.repo"></a></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
