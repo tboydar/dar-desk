@@ -125,6 +125,10 @@ const I18N = {
     'pomo.sessions': '已完成輪數',
     'pomo.workMin': '專注（分鐘）', 'pomo.breakMin': '休息（分鐘）',
     'pomo.done': '時間到！',
+    'mascot.g1': '嗨～很高興見到你！', 'mascot.g2': '今天有什麼新點子嗎？',
+    'mascot.g3': '點我一下，會有好事發生 ✨', 'mascot.g4': '想要 demo？交給我吧！',
+    'mascot.p1': '嘻嘻，好癢～', 'mascot.p2': '最喜歡你了！', 'mascot.p3': '（開心地晃了晃）',
+    'mascot.pet': '摸摸 Pip',
   },
   en: {
     'language': 'Language', 'theme': 'Theme', 'theme.auto': 'System', 'theme.light': 'Light', 'theme.dark': 'Dark',
@@ -247,6 +251,10 @@ const I18N = {
     'pomo.sessions': 'Completed rounds',
     'pomo.workMin': 'Focus (min)', 'pomo.breakMin': 'Break (min)',
     'pomo.done': "Time's up!",
+    'mascot.g1': 'Hi there, nice to meet you!', 'mascot.g2': 'Any new ideas today?',
+    'mascot.g3': 'Pet me — good things happen ✨', 'mascot.g4': 'Want a demo? Leave it to me!',
+    'mascot.p1': 'Hehe, that tickles!', 'mascot.p2': 'I like you too!', 'mascot.p3': '*happy wiggle*',
+    'mascot.pet': 'Pet Pip',
   },
   'zh-Hans': {
     'language': '语言', 'theme': '主题', 'theme.auto': '自动', 'theme.light': '浅色', 'theme.dark': '深色',
@@ -369,6 +377,10 @@ const I18N = {
     'pomo.sessions': '已完成轮数',
     'pomo.workMin': '专注（分钟）', 'pomo.breakMin': '休息（分钟）',
     'pomo.done': '时间到！',
+    'mascot.g1': '嗨～很高兴见到你！', 'mascot.g2': '今天有什么新点子吗？',
+    'mascot.g3': '点我一下，会有好事发生 ✨', 'mascot.g4': '想要 demo？交给我吧！',
+    'mascot.p1': '嘻嘻，好痒～', 'mascot.p2': '最喜欢你了！', 'mascot.p3': '（开心地晃了晃）',
+    'mascot.pet': '摸摸 Pip',
   },
   ja: {
     'language': '言語', 'theme': 'テーマ', 'theme.auto': '自動', 'theme.light': 'ライト', 'theme.dark': 'ダーク',
@@ -491,6 +503,10 @@ const I18N = {
     'pomo.sessions': '完了ラウンド',
     'pomo.workMin': '集中（分）', 'pomo.breakMin': '休憩（分）',
     'pomo.done': '時間です！',
+    'mascot.g1': 'やあ！はじめまして', 'mascot.g2': '今日はどんなアイデアがある？',
+    'mascot.g3': 'なでなでしてくれる？✨', 'mascot.g4': 'demo なら、まかせて！',
+    'mascot.p1': 'くすぐったいよ〜', 'mascot.p2': 'だいすき！', 'mascot.p3': '（うれしそうに揺れる）',
+    'mascot.pet': 'Pip をなでる',
   },
 };
 
@@ -663,6 +679,7 @@ function applyI18n() {
   $('lang-select').setAttribute('aria-label', t('language'));
   applyTheme();
   $('q-hours-unit').textContent = t('q.unit');
+  window.dispatchEvent(new CustomEvent('dardesk:i18n', { detail: { lang, dict: I18N[lang] } }));
 }
 
 const darkScheme = window.matchMedia?.('(prefers-color-scheme: dark)');
